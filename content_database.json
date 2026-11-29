@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:19:33.437Z",
+  "updated_at": "2026-11-29T17:29:00.304Z",
   "movies": [],
   "series": [
     {
@@ -832,29 +832,6 @@
     }
   ],
   "webapps": [
-    {
-      "id": "sopa_shishas_app_2026",
-      "title": "Mis Shishas",
-      "description": "Guarda tus shishas y tabacos con nombre y marca. Elige al instante si quieres ver las de la misma marca agrupadas juntas o en lista libre, sincronizado en tu cuenta de Sopa+.",
-      "web_url": "internal://shishas",
-      "thumbnail_url": "/webapps/shisha-poster.jpg",
-      "horizontal_image_url": "/webapps/shisha-banner.jpg",
-      "tags": [
-        "Herramienta",
-        "Shishas",
-        "Lista"
-      ],
-      "year": "2026",
-      "age_rating": "18",
-      "featured": false,
-      "views": 7,
-      "status": "approved",
-      "created_date": "2026-11-29T13:52:43.852Z",
-      "updated_date": "2026-11-29T17:19:32.951Z",
-      "created_by_id": "6a3e4fb985107a263e0a7665",
-      "created_by": "superweb.aym.anibal@gmail.com",
-      "is_sample": false
-    },
     {
       "featured": false,
       "web_url": "https://test-master-copy-e427d123.base44.app",
