@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:20:07.936Z",
+  "updated_at": "2026-11-29T17:22:06.531Z",
   "users": [
     {
       "id": "6a3e4fb985107a263e0a7665",
@@ -165,6 +165,33 @@
           "id": "p_1795612277347_6okc"
         }
       ]
+    },
+    {
+      "id": "user_mh4sucbzj",
+      "email": "verify_profiles_1795972923730@sopa.test",
+      "full_name": "Verify Test",
+      "role": "user",
+      "password": "scrypt$a3d02a3c5f698fac1e493333028210be$b8284be123ad3821d9c5bc3d965ed86eda265368a4e2878209c4f5402098168e7b51678c109189b493701b8a3ac3129913fa1f9abbd80c56f27a85f1b3516b0d",
+      "profiles": [
+        {
+          "id": "p_test_1",
+          "name": "Aníbal",
+          "avatar": "",
+          "avatar_url": "/api/avatars/image/sopa1mwwakib4.webp",
+          "color": "from-[#00D4FF] to-[#9D00FF]",
+          "isKids": false
+        },
+        {
+          "id": "p_test_2",
+          "name": "Peque",
+          "avatar": "P",
+          "color": "from-amber-400 to-orange-500",
+          "isKids": true
+        }
+      ],
+      "profiles_updated_at": "2026-11-29T17:22:03.992Z",
+      "created_date": "2026-11-29T17:22:03.787Z",
+      "updated_date": "2026-11-29T17:22:03.992Z"
     }
   ]
 }
