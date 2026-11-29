@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:18:33.651Z",
+  "updated_at": "2026-11-29T17:18:50.915Z",
   "movies": [],
   "series": [
     {
@@ -847,10 +847,10 @@
       "year": "2026",
       "age_rating": "18",
       "featured": false,
-      "views": 4,
+      "views": 6,
       "status": "approved",
       "created_date": "2026-11-29T13:52:43.852Z",
-      "updated_date": "2026-11-29T15:38:34.460Z",
+      "updated_date": "2026-11-29T17:18:50.437Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false
