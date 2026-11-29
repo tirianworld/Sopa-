@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T12:50:04.320Z",
+  "updated_at": "2026-11-29T13:46:45.897Z",
   "movies": [],
   "series": [
     {
@@ -862,14 +862,14 @@
       "title": "Libro de Tarot",
       "thumbnail_url": "https://i.imgur.com/eEepkGU.png",
       "horizontal_image_url": "https://i.imgur.com/kyiSemE.png",
-      "views": 19,
+      "views": 20,
       "status": "approved",
       "tags": [
         "Wiki"
       ],
       "id": "6a44ec88acfb90cb56dc4b44",
       "created_date": "2026-07-01T10:31:36.198000",
-      "updated_date": "2026-11-25T11:44:34.852Z",
+      "updated_date": "2026-11-29T13:46:45.411Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false
