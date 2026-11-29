@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:12:22.156Z",
+  "updated_at": "2026-11-29T15:17:02.143Z",
   "movies": [],
   "series": [
     {
@@ -850,7 +850,7 @@
       "views": 3,
       "status": "approved",
       "created_date": "2026-11-29T13:52:43.852Z",
-      "updated_date": "2026-11-29T14:11:09.967Z",
+      "updated_date": "2026-11-29T15:17:01.631Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false
