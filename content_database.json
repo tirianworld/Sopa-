@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:52:09.040Z",
+  "updated_at": "2026-11-30T18:52:47.769Z",
   "movies": [],
   "series": [
     {
@@ -900,20 +900,20 @@
       "title": "Mis Shishas",
       "description": "Guarda tus sabores y mezclas de shisha en apartados personalizados con marcas de España, eligiendo si agrupar los de la misma marca juntos o sin agrupar. Solo en Sopa+.",
       "web_url": "internal://shishas",
-      "thumbnail_url": "/webapps/shisha-poster.jpg",
-      "horizontal_image_url": "/webapps/shisha-banner.jpg",
+      "thumbnail_url": "https://m.media-amazon.com/images/I/71hBwnKvRxL._AC_UF894,1000_QL80_.jpg",
+      "horizontal_image_url": "https://m.media-amazon.com/images/I/71hBwnKvRxL._AC_UF894,1000_QL80_.jpg",
       "year": "2026",
-      "age_rating": "18",
+      "age_rating": "3",
       "tags": [
         "Herramienta",
         "Shishas",
         "Lista"
       ],
       "status": "approved",
-      "featured": false,
+      "featured": true,
       "views": 0,
       "created_date": "2026-11-29T00:00:00.000Z",
-      "updated_date": "2026-11-29T17:39:15.560Z",
+      "updated_date": "2026-11-30T18:52:45.779Z",
       "is_sample": false
     }
   ],
