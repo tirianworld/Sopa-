@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-30T18:21:58.586Z",
+  "updated_at": "2026-11-30T18:48:18.571Z",
   "users": [
     {
       "id": "6a3e4fb985107a263e0a7665",
       "email": "superweb.aym.anibal@gmail.com",
       "full_name": "Aníbal Sopa",
       "role": "admin",
-      "password": "scrypt$574efd63159541e494a659c4efe3a034$461619a942fa3b8549cd9433e689f0094db90ca57ab16ea1f89922b0c0867fc6d35591974f362ccfaabff807afb891bce2e2e8f6976979a61a9de6579cdf4bb2",
+      "password": "scrypt$a613b4ec40efda321e764b7fe20c56ad$f8b76b19ec1e437a9a15cb61c941bc50df651bf05285a9146507926b3782296caa2fa1a34b70e4b7c1971cf1d84937b4e171c0cfb70285b3193b3d3f9bf05c77",
       "profiles": []
     },
     {
