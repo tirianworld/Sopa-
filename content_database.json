@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:51:51.903Z",
+  "updated_at": "2026-11-30T18:52:09.040Z",
   "movies": [],
   "series": [
     {
@@ -735,7 +735,7 @@
       "updated_date": "2026-11-14T23:39:03.012Z"
     },
     {
-      "duration": "7.08 min",
+      "duration": "428 s",
       "episode_number": 6,
       "video_url": "https://youtu.be/aOooWH1mI-Y",
       "season": 1,
@@ -745,7 +745,7 @@
       "series_id": "6a3e9acb09831d0c6537bdf9",
       "id": "6a3e9cafa98267ef83a5ee28",
       "created_date": "2026-06-26T15:37:19.816000",
-      "updated_date": "2026-06-26T15:37:19.816000",
+      "updated_date": "2026-11-30T18:52:08.513Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false
