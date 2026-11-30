@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:52:47.769Z",
+  "updated_at": "2026-11-30T18:53:12.433Z",
   "movies": [],
   "series": [
     {
@@ -841,14 +841,14 @@
       "title": "¿Como de X eres?",
       "thumbnail_url": "https://i.imgur.com/eI95317.png",
       "horizontal_image_url": "https://i.imgur.com/bDSNiwX.png",
-      "views": 28,
+      "views": 29,
       "status": "approved",
       "tags": [
         "Juego"
       ],
       "id": "6a4536daea4dbb86c8d38ad7",
       "created_date": "2026-07-01T15:48:42.438000",
-      "updated_date": "2026-11-25T11:44:34.852Z",
+      "updated_date": "2026-11-30T18:53:10.323Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false
