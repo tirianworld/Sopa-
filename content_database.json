@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:55:42.533Z",
+  "updated_at": "2026-11-30T18:57:17.633Z",
   "movies": [],
   "series": [
     {
@@ -829,6 +829,22 @@
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false
+    },
+    {
+      "id": "aodfspz19mx3mqyo3",
+      "series_id": "loi58esm1mu027plk",
+      "title": "caca",
+      "description": "caca",
+      "video_url": "https://youtu.be/oFnzUmgt78o?si=R_F6bmRY9WljepTX",
+      "backup_video_url": "https://youtu.be/oFnzUmgt78o?si=R_F6bmRY9WljepTX",
+      "thumbnail_url": "https://m.media-amazon.com/images/I/71hBwnKvRxL._AC_UF894,1000_QL80_.jpg",
+      "duration": "12.10",
+      "season": 1,
+      "episode_number": 1,
+      "created_by_id": "6a3e4fb985107a263e0a7665",
+      "created_by": "superweb.aym.anibal@gmail.com",
+      "created_date": "2026-11-30T18:57:15.267Z",
+      "updated_date": "2026-11-30T18:57:15.267Z"
     }
   ],
   "webapps": [
