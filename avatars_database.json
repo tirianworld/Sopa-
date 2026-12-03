@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T12:01:54.956Z",
-  "total_avatars": 47,
+  "updated_at": "2026-12-03T12:12:54.948Z",
+  "total_avatars": 46,
   "total_parts": 1,
   "part": 1,
   "categories": [
@@ -385,16 +385,6 @@
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com",
       "updated_date": "2026-08-30T15:59:46.189Z"
-    },
-    {
-      "id": "5s5qvct7gmtg4fe5e",
-      "name": "Pablo muck",
-      "category": "MUCK",
-      "image_url": "/api/avatars/image/5s5qvct7gmtg4fe5e.webp",
-      "created_date": "2026-08-30T18:06:33.314Z",
-      "created_by_id": "user_y2srvc4cu",
-      "created_by": "norastreable@gmail.com",
-      "updated_date": "2026-08-30T18:06:33.314Z"
     },
     {
       "id": "y59461biwmthcgz9s",
