@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T23:15:03.890Z",
+  "updated_at": "2026-12-06T23:15:31.571Z",
   "movies": [],
   "series": [
     {
@@ -436,13 +436,13 @@
       "title": "sdds",
       "thumbnail_url": "",
       "horizontal_image_url": "",
-      "views": 3,
+      "views": 4,
       "trailer_url": "",
       "status": "approved",
       "tags": [],
       "id": "6a47f3c413250115d4a88be5",
       "created_date": "2026-07-03T17:39:16.340000",
-      "updated_date": "2026-11-30T18:51:51.451Z",
+      "updated_date": "2026-12-06T23:15:31.067Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false
