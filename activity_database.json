@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:03:37.753Z",
+  "updated_at": "2026-12-07T01:03:47.294Z",
   "watchProgress": [
     {
       "id": "ibvxgks5dmtqdgqz1",
@@ -206,12 +206,51 @@
       "content_type": "series",
       "series_id": "6a47f3c413250115d4a88be5",
       "user_id": "user_pefhfdoe0",
-      "position": 5,
-      "duration": 846,
+      "position": 246,
+      "duration": 847,
       "created_by_id": "user_pefhfdoe0",
       "created_by": "etesech@g",
       "created_date": "2026-12-07T01:03:35.169Z",
-      "updated_date": "2026-12-07T01:03:35.169Z"
+      "updated_date": "2026-12-07T01:03:45.720Z"
+    },
+    {
+      "id": "gshbzms9gmxckh9d0",
+      "content_id": "gxe4d2on8mxckfpte",
+      "content_type": "series",
+      "series_id": "6a47f3c413250115d4a88be5",
+      "user_id": "user_pefhfdoe0",
+      "position": 16,
+      "duration": 847,
+      "created_by_id": "user_pefhfdoe0",
+      "created_by": "etesech@g",
+      "created_date": "2026-12-07T01:03:38.916Z",
+      "updated_date": "2026-12-07T01:03:38.916Z"
+    },
+    {
+      "id": "eui0o3cblmxckh9yx",
+      "content_id": "gxe4d2on8mxckfpte",
+      "content_type": "series",
+      "series_id": "6a47f3c413250115d4a88be5",
+      "user_id": "user_pefhfdoe0",
+      "position": 32,
+      "duration": 847,
+      "created_by_id": "user_pefhfdoe0",
+      "created_by": "etesech@g",
+      "created_date": "2026-12-07T01:03:39.705Z",
+      "updated_date": "2026-12-07T01:03:39.705Z"
+    },
+    {
+      "id": "j4vya8kd5mxckhal9",
+      "content_id": "gxe4d2on8mxckfpte",
+      "content_type": "series",
+      "series_id": "6a47f3c413250115d4a88be5",
+      "user_id": "user_pefhfdoe0",
+      "position": 43,
+      "duration": 847,
+      "created_by_id": "user_pefhfdoe0",
+      "created_by": "etesech@g",
+      "created_date": "2026-12-07T01:03:40.509Z",
+      "updated_date": "2026-12-07T01:03:40.509Z"
     }
   ],
   "myList": [
