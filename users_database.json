@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:00:59.916Z",
+  "updated_at": "2026-12-07T01:03:20.050Z",
   "users": [
     {
       "id": "6a3e4fb985107a263e0a7665",
@@ -165,6 +165,13 @@
           "id": "p_1795612277347_6okc"
         }
       ]
+    },
+    {
+      "id": "user_pefhfdoe0",
+      "email": "etesech@g",
+      "full_name": "etesech",
+      "role": "user",
+      "password": "scrypt$4f3a4af5dd2e599275d62420a1063d48$2b072ab01afc4776b4666a9f0194a7b93096a5b8ba2c6fccbb07362c70de72b76a7f7b3652cddebf4e5a42f20ce9b53e0195710fb65e65498078d49a401c81cc"
     }
   ]
 }
