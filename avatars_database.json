@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T00:56:37.311Z",
-  "total_avatars": 46,
+  "updated_at": "2026-12-07T01:44:02.615Z",
+  "total_avatars": 47,
   "total_parts": 1,
   "part": 1,
   "categories": [
@@ -553,6 +553,16 @@
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com",
       "updated_date": "2026-08-29T14:42:02.172Z"
+    },
+    {
+      "id": "xb6dsj14pmu2jl32z",
+      "name": "Verius how to fish",
+      "category": "How to Fish",
+      "image_url": "/api/avatars/image/xb6dsj14pmu2jl32z.webp",
+      "created_date": "2026-09-15T10:41:49.057Z",
+      "created_by_id": "user_y2srvc4cu",
+      "created_by": "norastreable@gmail.com",
+      "updated_date": "2026-09-15T10:41:49.057Z"
     }
   ]
 }
