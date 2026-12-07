@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:39:27.615Z",
+  "updated_at": "2026-12-07T01:39:53.342Z",
   "movies": [],
   "series": [
     {
@@ -436,7 +436,7 @@
       "title": "Las fantasticas haventuras de mi",
       "thumbnail_url": "https://cdn.phototourl.com/anon/2026-12-07-a324f22e-8e73-4531-8bef-5b42f4229f77.png",
       "horizontal_image_url": "https://cdn.phototourl.com/anon/2026-12-07-a324f22e-8e73-4531-8bef-5b42f4229f77.png",
-      "views": 6,
+      "views": 7,
       "trailer_url": "https://youtu.be/-p_TBe0Re_s?si=zOXnzUi28BfWWd_v",
       "status": "approved",
       "tags": [
@@ -444,7 +444,7 @@
       ],
       "id": "6a47f3c413250115d4a88be5",
       "created_date": "2026-07-03T17:39:16.340000",
-      "updated_date": "2026-12-07T01:03:54.468Z",
+      "updated_date": "2026-12-07T01:39:52.863Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
