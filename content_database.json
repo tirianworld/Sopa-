@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:01:13.851Z",
+  "updated_at": "2026-12-07T01:02:28.651Z",
   "movies": [],
   "series": [
     {
@@ -852,6 +852,20 @@
       "created_by": "superweb.aym.anibal@gmail.com",
       "created_date": "2026-11-30T18:57:15.267Z",
       "updated_date": "2026-11-30T18:57:15.267Z"
+    },
+    {
+      "id": "gxe4d2on8mxckfpte",
+      "series_id": "6a47f3c413250115d4a88be5",
+      "title": "mI NACIMIENTO",
+      "description": "EN este video naci yo uwu",
+      "video_url": "https://youtu.be/Nv6IMCm-LCA?si=9l0XWkaO7B7N_lob",
+      "backup_video_url": "https://youtu.be/Nv6IMCm-LCA?si=9l0XWkaO7B7N_lob",
+      "thumbnail_url": "https://youtu.be/Nv6IMCm-LCA?si=9l0XWkaO7B7N_lob",
+      "duration": "13",
+      "season": 1,
+      "episode_number": 1,
+      "created_date": "2026-12-07T01:02:26.930Z",
+      "updated_date": "2026-12-07T01:02:26.930Z"
     }
   ],
   "webapps": [
