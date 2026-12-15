@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T21:20:11.390Z",
+  "updated_at": "2026-12-15T21:41:15.037Z",
   "users": [
     {
       "id": "6a3e4fb985107a263e0a7665",
@@ -179,6 +179,13 @@
       "full_name": "F5rcrc",
       "role": "user",
       "password": "scrypt$f0692bcca4e8da316ac76264203c4faa$6e9e86a705549b406fb4f0810c0cf092f577b869dad1de1686fcd351b4e5364e2e1e6104bdbcc86c421342f5dcd4aef6add53258979a7084c3547ce3900fb3c9"
+    },
+    {
+      "id": "user_cvb5ft47u",
+      "email": "cnuoynxwhsqizkbwuw@gonrr.net",
+      "full_name": "cnuoynxwhsqizkbwuw",
+      "role": "user",
+      "password": "scrypt$3a227f17ac603bef02a42bbc59c774d7$b502ca0b6e2c4dcd6878c0f54d8c675117a39166e5d5c9ee6ea6e30981448420906ff553d117b0d14e2c1c3811e7abce609369b085581e3b58e03973cd54250e"
     }
   ]
 }
