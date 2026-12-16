@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:45:10.490Z",
+  "updated_at": "2026-12-16T16:52:05.371Z",
   "users": [
     {
       "id": "6a3e4fb985107a263e0a7665",
@@ -171,21 +171,24 @@
       "email": "etesech@g",
       "full_name": "etesech",
       "role": "user",
-      "password": "scrypt$4f3a4af5dd2e599275d62420a1063d48$2b072ab01afc4776b4666a9f0194a7b93096a5b8ba2c6fccbb07362c70de72b76a7f7b3652cddebf4e5a42f20ce9b53e0195710fb65e65498078d49a401c81cc"
+      "password": "scrypt$4f3a4af5dd2e599275d62420a1063d48$2b072ab01afc4776b4666a9f0194a7b93096a5b8ba2c6fccbb07362c70de72b76a7f7b3652cddebf4e5a42f20ce9b53e0195710fb65e65498078d49a401c81cc",
+      "profiles": []
     },
     {
       "id": "user_d79d6xj4d",
       "email": "chughi@g",
       "full_name": "F5rcrc",
       "role": "user",
-      "password": "scrypt$f0692bcca4e8da316ac76264203c4faa$6e9e86a705549b406fb4f0810c0cf092f577b869dad1de1686fcd351b4e5364e2e1e6104bdbcc86c421342f5dcd4aef6add53258979a7084c3547ce3900fb3c9"
+      "password": "scrypt$f0692bcca4e8da316ac76264203c4faa$6e9e86a705549b406fb4f0810c0cf092f577b869dad1de1686fcd351b4e5364e2e1e6104bdbcc86c421342f5dcd4aef6add53258979a7084c3547ce3900fb3c9",
+      "profiles": []
     },
     {
       "id": "user_cvb5ft47u",
       "email": "cnuoynxwhsqizkbwuw@gonrr.net",
       "full_name": "cnuoynxwhsqizkbwuw",
       "role": "user",
-      "password": "scrypt$3a227f17ac603bef02a42bbc59c774d7$b502ca0b6e2c4dcd6878c0f54d8c675117a39166e5d5c9ee6ea6e30981448420906ff553d117b0d14e2c1c3811e7abce609369b085581e3b58e03973cd54250e"
+      "password": "scrypt$3a227f17ac603bef02a42bbc59c774d7$b502ca0b6e2c4dcd6878c0f54d8c675117a39166e5d5c9ee6ea6e30981448420906ff553d117b0d14e2c1c3811e7abce609369b085581e3b58e03973cd54250e",
+      "profiles": []
     }
   ]
 }
