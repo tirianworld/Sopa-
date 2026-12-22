@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:34:27.788Z",
+  "updated_at": "2026-12-22T17:42:27.662Z",
   "movies": [],
   "series": [
     {
@@ -32,7 +32,8 @@
         "horror",
         "chill"
       ],
-      "excluded_category_ids": []
+      "excluded_category_ids": [],
+      "trailer_url": "https://www.youtube.com/watch?v=zinvwePfbvE&sopa_trailer=1&cuts=14p+6,46p+6,74p+7,88p+5"
     },
     {
       "seasons": 1,
@@ -96,7 +97,7 @@
       "thumbnail_url": "https://i.imgur.com/W3pUf8R.png",
       "horizontal_image_url": "https://i.imgur.com/Tnnii1s.png",
       "views": 17,
-      "trailer_url": null,
+      "trailer_url": "https://www.youtube.com/watch?v=FHVCgANukAo&sopa_trailer=1&cuts=477+7,62p+6,83p+7",
       "status": "approved",
       "tags": [],
       "id": "6a42abc73d8c27acf84344db",
@@ -124,7 +125,7 @@
       "thumbnail_url": "https://i.imgur.com/nhi8FrP.png",
       "horizontal_image_url": "https://i.imgur.com/WWvjctZ.png",
       "views": 25,
-      "trailer_url": null,
+      "trailer_url": "https://www.youtube.com/watch?v=wC0FAtKKotc&sopa_trailer=1&cuts=186+6,52p+6,79p+7,90p+5",
       "status": "approved",
       "tags": [],
       "id": "6a42a5043e4134332f4c81e1",
@@ -166,7 +167,8 @@
         "solo"
       ],
       "excluded_category_ids": [],
-      "exclude_from_247": false
+      "exclude_from_247": false,
+      "trailer_url": "https://www.youtube.com/watch?v=yUuGLDxzfoc&sopa_trailer=1&cuts=18p+7,48p+7,77p+7"
     },
     {
       "seasons": 1,
@@ -178,7 +180,7 @@
       "thumbnail_url": "https://i.imgur.com/qFRUSGa.png",
       "horizontal_image_url": "https://i.imgur.com/TLdeWqH.png",
       "views": 29,
-      "trailer_url": null,
+      "trailer_url": "https://www.youtube.com/watch?v=XNwMGyQn8Dw&sopa_trailer=1&cuts=15p+6,44p+7,72p+7,86p+5",
       "status": "approved",
       "tags": [],
       "id": "6a4060fd82bb14418f6c19fa",
@@ -310,7 +312,8 @@
         "solo",
         "action"
       ],
-      "excluded_category_ids": []
+      "excluded_category_ids": [],
+      "trailer_url": "https://www.youtube.com/watch?v=voionx6nvNU&sopa_trailer=1&cuts=12p+7,45p+7,78p+7"
     },
     {
       "id": "i6e7110nymtvj7fbt",
@@ -342,7 +345,8 @@
         "horror",
         "chill"
       ],
-      "excluded_category_ids": []
+      "excluded_category_ids": [],
+      "trailer_url": "https://www.youtube.com/watch?v=sXCKu1hANzQ&sopa_trailer=1&cuts=16p+6,49p+7,80p+7"
     },
     {
       "id": "jjeoy7fjqmtznybat",
@@ -375,7 +379,8 @@
         "solo",
         "action"
       ],
-      "excluded_category_ids": []
+      "excluded_category_ids": [],
+      "trailer_url": "https://www.youtube.com/watch?v=XhGKD8jaCDI&sopa_trailer=1&cuts=18p+6,46p+6,73p+7,88p+5"
     },
     {
       "id": "loi58esm1mu027plk",
@@ -406,7 +411,8 @@
       "created_by": "norastreable@gmail.com",
       "created_date": "2026-09-13T16:59:59.192Z",
       "updated_date": "2026-12-07T19:25:32.069Z",
-      "featured": false
+      "featured": false,
+      "trailer_url": "https://www.youtube.com/watch?v=e5SwPTgZMhU&sopa_trailer=1&cuts=14p+6,43p+6,71p+7,87p+5"
     },
     {
       "seasons": 1,
@@ -426,7 +432,8 @@
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
-      "exclude_from_247": true
+      "exclude_from_247": true,
+      "trailer_url": "https://www.youtube.com/watch?v=YV0L98CTQcE&sopa_trailer=1&cuts=15p+6,47p+7,76p+7"
     }
   ],
   "episodes": [
