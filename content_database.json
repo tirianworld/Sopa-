@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:49:10.822Z",
+  "updated_at": "2026-12-22T17:49:38.783Z",
   "movies": [],
   "series": [
     {
@@ -96,13 +96,13 @@
       "title": "Balatro",
       "thumbnail_url": "https://i.imgur.com/W3pUf8R.png",
       "horizontal_image_url": "https://i.imgur.com/Tnnii1s.png",
-      "views": 17,
+      "views": 18,
       "trailer_url": "https://www.youtube.com/watch?v=FHVCgANukAo&sopa_trailer=1&cuts=477+7,62p+6,83p+7",
       "status": "approved",
       "tags": [],
       "id": "6a42abc73d8c27acf84344db",
       "created_date": "2026-06-29T17:30:47.323000",
-      "updated_date": "2026-12-22T15:50:27.419Z",
+      "updated_date": "2026-12-22T17:49:38.252Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
