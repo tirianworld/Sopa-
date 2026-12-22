@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:30:41.150Z",
+  "updated_at": "2026-12-22T16:35:15.503Z",
   "movies": [],
   "series": [
     {
@@ -426,33 +426,6 @@
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
       "exclude_from_247": true
-    },
-    {
-      "seasons": 10,
-      "featured": true,
-      "year": "2026",
-      "age_rating": "3",
-      "description": "me cago mucho por el culillo uwu",
-      "title": "Las fantasticas haventuras de mi",
-      "thumbnail_url": "https://cdn.phototourl.com/anon/2026-12-07-a324f22e-8e73-4531-8bef-5b42f4229f77.png",
-      "horizontal_image_url": "https://cdn.phototourl.com/anon/2026-12-07-a324f22e-8e73-4531-8bef-5b42f4229f77.png",
-      "views": 16,
-      "trailer_url": "https://youtu.be/-p_TBe0Re_s?si=zOXnzUi28BfWWd_v",
-      "status": "approved",
-      "tags": [
-        "comediA"
-      ],
-      "id": "6a47f3c413250115d4a88be5",
-      "created_date": "2026-07-03T17:39:16.340000",
-      "updated_date": "2026-12-14T11:58:26.105Z",
-      "created_by_id": "6a3e4fb985107a263e0a7665",
-      "created_by": "superweb.aym.anibal@gmail.com",
-      "is_sample": false,
-      "related_series_ids": [],
-      "category_ids": [],
-      "excluded_category_ids": [
-        "new_series"
-      ]
     }
   ],
   "episodes": [
@@ -852,20 +825,6 @@
       "created_by": "superweb.aym.anibal@gmail.com",
       "created_date": "2026-11-30T18:57:15.267Z",
       "updated_date": "2026-11-30T18:57:15.267Z"
-    },
-    {
-      "id": "gxe4d2on8mxckfpte",
-      "series_id": "6a47f3c413250115d4a88be5",
-      "title": "mI NACIMIENTO",
-      "description": "EN este video naci yo uwu",
-      "video_url": "https://youtu.be/iayT9SM7RQE?si=fi2gfEDhHDmg015t",
-      "backup_video_url": "https://youtu.be/Nv6IMCm-LCA?si=9l0XWkaO7B7N_lob",
-      "thumbnail_url": "https://youtu.be/Nv6IMCm-LCA?si=9l0XWkaO7B7N_lob",
-      "duration": "13",
-      "season": 1,
-      "episode_number": 1,
-      "created_date": "2026-12-07T01:02:26.930Z",
-      "updated_date": "2026-12-07T01:06:46.280Z"
     }
   ],
   "webapps": [
@@ -952,8 +911,33 @@
       "created_date": "2026-11-29T00:00:00.000Z",
       "updated_date": "2026-12-17T07:07:04.789Z",
       "is_sample": false
+    },
+    {
+      "id": "cartas_contra_sopa_tv",
+      "title": "Cartas Contra Sopa+",
+      "description": "Juego de fiesta estilo Cartas Contra la Humanidad diseñado como Netflix Games para TV. Juega en el sofá contra los bots de Sopa+ o crea una sala TV con código para conectar los móviles de tus amigos en tiempo real.",
+      "web_url": "internal://cartas-sopa",
+      "thumbnail_url": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800&auto=format&fit=crop&q=80",
+      "horizontal_image_url": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=1600&auto=format&fit=crop&q=80",
+      "tags": [
+        "juego",
+        "party",
+        "cartas",
+        "tv",
+        "multijugador",
+        "humor"
+      ],
+      "age_rating": "16",
+      "year": "2026",
+      "status": "approved",
+      "featured": true,
+      "views": 26,
+      "created_date": "2026-12-22T16:29:45.872Z",
+      "updated_date": "2026-12-22T16:35:14.881Z",
+      "is_sample": false
     }
   ],
+  "shorts": [],
   "contentRatings": [
     {
       "id": "rating_6a3e7b9f8bd3250673ca6f51_1788534422712",
