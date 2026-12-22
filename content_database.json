@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:22:43.894Z",
+  "updated_at": "2026-12-22T17:23:01.002Z",
   "movies": [],
   "series": [
     {
@@ -826,6 +826,21 @@
       "created_by": "superweb.aym.anibal@gmail.com",
       "created_date": "2026-11-30T18:57:15.267Z",
       "updated_date": "2026-11-30T18:57:15.267Z"
+    },
+    {
+      "id": "qf3iza92pmxyz2i29",
+      "series_id": "6a4298b36a93b1ad8806d3fd",
+      "title": "Que dura mas? Portal 1 o una cachimba",
+      "description": "",
+      "video_url": "https://www.youtube.com/watch?v=qMkBwP-3sro",
+      "thumbnail_url": "https://i.imgur.com/yhUPElx.png",
+      "duration": "57:52",
+      "season": 1,
+      "episode_number": 3,
+      "created_by_id": "user_y2srvc4cu",
+      "created_by": "norastreable@gmail.com",
+      "created_date": "2026-12-22T17:23:00.465Z",
+      "updated_date": "2026-12-22T17:23:00.465Z"
     }
   ],
   "webapps": [
