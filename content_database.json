@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:14:53.540Z",
+  "updated_at": "2026-12-23T19:14:55.721Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -715,7 +715,7 @@
       "series_id": "i6e7110nymtvj7fbt",
       "title": "Pesca con Autistas: [How To Fish]",
       "description": "",
-      "video_url": "https://youtu.be/sXCKu1hANzQ",
+      "video_url": "/media/sXCKu1hANzQ.mp4",
       "thumbnail_url": "https://i.imgur.com/sndCl9V.png",
       "duration": "17.32 min",
       "season": 1,
@@ -723,7 +723,8 @@
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com",
       "created_date": "2026-09-10T13:03:25.062Z",
-      "updated_date": "2026-09-10T13:03:25.062Z"
+      "updated_date": "2026-12-23T19:14:55.183Z",
+      "backup_url": "https://youtu.be/sXCKu1hANzQ"
     },
     {
       "id": "7d3dyl990mtvrdovq",
