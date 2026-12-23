@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:11:31.194Z",
+  "updated_at": "2026-12-23T09:15:37.409Z",
   "movies": [],
   "series": [
     {
@@ -295,12 +295,12 @@
       "title": "¿Que coño es? D&D Edition",
       "thumbnail_url": "https://i.imgur.com/K9kKzOi.png",
       "horizontal_image_url": "https://i.imgur.com/VqU5TRO.png",
-      "views": 28,
+      "views": 29,
       "status": "approved",
       "tags": [],
       "id": "6a3e50d7e936b779ece0952f",
       "created_date": "2026-06-26T10:13:43.807000",
-      "updated_date": "2026-12-22T15:59:58.772Z",
+      "updated_date": "2026-12-23T09:11:04.204Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
@@ -436,31 +436,27 @@
       "trailer_url": "https://www.youtube.com/watch?v=YV0L98CTQcE&sopa_trailer=1&cuts=15p+6,47p+7,76p+7"
     },
     {
-      "seasons": 10,
-      "featured": true,
+      "id": "f9mfkt0l4mxzx3jw8",
+      "title": "mini Zer0_NadA",
+      "description": "Antes de cruzar planos del Multiverso o morir de formas imposibles en Muck, existía una reliquia histórica del canal: la era mini de Zer0_NadA. Desde partidas caóticas de Clash Royale con \"los huesitos\", carnicerías metálicas en Star Wars Battlefront II y líos descomunales en GTA, hasta un doble especial de Halloween pillando en CubeCraft. Cinco joyas vintage que demuestran que el caos ya venía de serie.",
+      "thumbnail_url": "https://i.ytimg.com/vi/FE65_jLHqr4/hqdefault.jpg",
+      "horizontal_image_url": "https://i.ytimg.com/vi/FE65_jLHqr4/hqdefault.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=FE65_jLHqr4&sopa_trailer=1&cuts=14p+6,46p+6,76p+7",
+      "seasons": 1,
       "year": "2026",
-      "age_rating": "3",
-      "description": "me cago mucho por el culillo uwu",
-      "title": "Las fantasticas haventuras de mi",
-      "thumbnail_url": "https://cdn.phototourl.com/anon/2026-12-07-a324f22e-8e73-4531-8bef-5b42f4229f77.png",
-      "horizontal_image_url": "https://cdn.phototourl.com/anon/2026-12-07-a324f22e-8e73-4531-8bef-5b42f4229f77.png",
-      "views": 16,
-      "trailer_url": "https://youtu.be/-p_TBe0Re_s?si=zOXnzUi28BfWWd_v",
-      "status": "approved",
+      "age_rating": "13",
       "tags": [
-        "comediA"
+        "Humor",
+        "Un Solo Miembro",
+        "Retro"
       ],
-      "id": "6a47f3c413250115d4a88be5",
-      "created_date": "2026-07-03T17:39:16.340000",
-      "updated_date": "2026-12-14T11:58:26.105Z",
-      "created_by_id": "6a3e4fb985107a263e0a7665",
-      "created_by": "superweb.aym.anibal@gmail.com",
-      "is_sample": false,
-      "related_series_ids": [],
-      "category_ids": [],
-      "excluded_category_ids": [
-        "new_series"
-      ]
+      "status": "approved",
+      "featured": false,
+      "exclude_from_featured": true,
+      "exclude_from_247": true,
+      "views": 0,
+      "created_date": "2026-12-23T09:15:36.440Z",
+      "updated_date": "2026-12-23T09:15:36.440Z"
     }
   ],
   "episodes": [
@@ -877,18 +873,69 @@
       "updated_date": "2026-12-22T17:23:00.465Z"
     },
     {
-      "id": "gxe4d2on8mxckfpte",
-      "series_id": "6a47f3c413250115d4a88be5",
-      "title": "mI NACIMIENTO",
-      "description": "EN este video naci yo uwu",
-      "video_url": "https://youtu.be/iayT9SM7RQE?si=fi2gfEDhHDmg015t",
-      "backup_video_url": "https://youtu.be/Nv6IMCm-LCA?si=9l0XWkaO7B7N_lob",
-      "thumbnail_url": "https://youtu.be/Nv6IMCm-LCA?si=9l0XWkaO7B7N_lob",
-      "duration": "13",
+      "id": "fwl9aagg8mxzx3jz4",
+      "series_id": "f9mfkt0l4mxzx3jw8",
       "season": 1,
+      "season_number": 1,
       "episode_number": 1,
-      "created_date": "2026-12-07T01:02:26.930Z",
-      "updated_date": "2026-12-07T01:06:46.280Z"
+      "title": "juegos random (clash royale) -los huesitos y el comienzo-",
+      "video_url": "https://youtu.be/FE65_jLHqr4",
+      "thumbnail_url": "https://i.ytimg.com/vi/FE65_jLHqr4/hqdefault.jpg",
+      "description": "El origen de todo: Clash Royale, los huesitos y el comienzo de la leyenda mini Zer0_NadA.",
+      "created_date": "2026-12-23T09:15:36.544Z",
+      "updated_date": "2026-12-23T09:15:36.544Z"
+    },
+    {
+      "id": "a3xg8i7eymxzx3k3h",
+      "series_id": "f9mfkt0l4mxzx3jw8",
+      "season": 1,
+      "season_number": 1,
+      "episode_number": 2,
+      "title": "STAR WARS™ Battlefront™ II carniceria ._. Metalica?",
+      "video_url": "https://youtu.be/KbAEPqP4c3A",
+      "thumbnail_url": "https://i.ytimg.com/vi/KbAEPqP4c3A/hqdefault.jpg",
+      "description": "Sables láser, blásters y una carnicería metálica en una galaxia muy, muy lejana.",
+      "created_date": "2026-12-23T09:15:36.701Z",
+      "updated_date": "2026-12-23T09:15:36.701Z"
+    },
+    {
+      "id": "tk60pa0rqmxzx3k5t",
+      "series_id": "f9mfkt0l4mxzx3jw8",
+      "season": 1,
+      "season_number": 1,
+      "episode_number": 3,
+      "title": "gta se lia muchísimo",
+      "video_url": "https://youtu.be/9bmV1WSnUIQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/9bmV1WSnUIQ/hqdefault.jpg",
+      "description": "Lo que empieza tranquilo en Los Santos acaba liándose muchísimo en cuestión de minutos.",
+      "created_date": "2026-12-23T09:15:36.785Z",
+      "updated_date": "2026-12-23T09:15:36.785Z"
+    },
+    {
+      "id": "wkrwyvbh1mxzx3k7p",
+      "series_id": "f9mfkt0l4mxzx3jw8",
+      "season": 1,
+      "season_number": 1,
+      "episode_number": 4,
+      "title": "especial halloween parte 1 empieza los juegos del craft",
+      "video_url": "https://youtu.be/KnYOzRhl98U",
+      "thumbnail_url": "https://i.ytimg.com/vi/KnYOzRhl98U/hqdefault.jpg",
+      "description": "Primera parte del especial de Halloween: arrancan los juegos del craft.",
+      "created_date": "2026-12-23T09:15:36.853Z",
+      "updated_date": "2026-12-23T09:15:36.853Z"
+    },
+    {
+      "id": "3wu6ax5u3mxzx3k9u",
+      "series_id": "f9mfkt0l4mxzx3jw8",
+      "season": 1,
+      "season_number": 1,
+      "episode_number": 5,
+      "title": "especial hallowen parte 2 pillando en cubecraft",
+      "video_url": "https://youtu.be/7I6VorPfl2M",
+      "thumbnail_url": "https://i.ytimg.com/vi/7I6VorPfl2M/hqdefault.jpg",
+      "description": "Segunda parte del especial de Halloween pillando sin piedad en CubeCraft.",
+      "created_date": "2026-12-23T09:15:36.930Z",
+      "updated_date": "2026-12-23T09:15:36.930Z"
     }
   ],
   "webapps": [
@@ -1001,6 +1048,7 @@
       "is_sample": false
     }
   ],
+  "shorts": [],
   "contentRatings": [
     {
       "id": "rating_6a3e7b9f8bd3250673ca6f51_1788534422712",
@@ -1010,6 +1058,28 @@
       "user_id": "user_y2srvc4cu",
       "updated_date": "2026-09-04T15:07:04.494Z",
       "created_date": "2026-09-04T15:07:02.712Z",
+      "created_by_id": "user_y2srvc4cu",
+      "created_by": "norastreable@gmail.com"
+    },
+    {
+      "id": "rating_6a3e9acb09831d0c6537bdf9_1797960782141",
+      "content_id": "6a3e9acb09831d0c6537bdf9",
+      "content_type": "series",
+      "rating": "love",
+      "user_id": "user_y2srvc4cu",
+      "updated_date": "2026-12-22T17:33:02.486Z",
+      "created_date": "2026-12-22T17:33:02.486Z",
+      "created_by_id": "user_y2srvc4cu",
+      "created_by": "norastreable@gmail.com"
+    },
+    {
+      "id": "rating_6a3f97cec50786d4155ac304_1797962655797",
+      "content_id": "6a3f97cec50786d4155ac304",
+      "content_type": "series",
+      "rating": "love",
+      "user_id": "user_y2srvc4cu",
+      "updated_date": "2026-12-22T18:04:15.832Z",
+      "created_date": "2026-12-22T18:04:15.832Z",
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com"
     }
