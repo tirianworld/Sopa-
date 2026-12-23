@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:21:31.362Z",
+  "updated_at": "2026-12-23T09:25:33.955Z",
   "movies": [],
   "series": [
     {
@@ -457,6 +457,27 @@
       "views": 2,
       "created_date": "2026-12-23T09:15:36.440Z",
       "updated_date": "2026-12-23T09:21:30.906Z"
+    },
+    {
+      "id": "k65lc3alkmxzxgcif",
+      "title": "Portal",
+      "description": "En las instalaciones de Aperture Science se han hecho experimentos científicos muy serios, pero ninguno tan trascendental como este: ¿qué dura más, pasarse Portal 1 entero o una cachimba bien cargada? Entre portales azules y naranjas, físicas imposibles, comentarios pasivo-agresivos de GLaDOS y caladas estratégicas entre cámara y cámara, esta serie original de Sopa+ demuestra que la ciencia avanza mucho mejor con humo y cero paciencia.",
+      "thumbnail_url": "/posters/portal-sopa.jpg",
+      "horizontal_image_url": "https://i.imgur.com/yhUPElx.png",
+      "trailer_url": "https://www.youtube.com/watch?v=qMkBwP-3sro&sopa_trailer=1&cuts=15p+6,48p+7,78p+7",
+      "seasons": 1,
+      "year": "2026",
+      "age_rating": "13",
+      "tags": [
+        "Humor",
+        "Puzzle",
+        "Un Solo Miembro"
+      ],
+      "status": "approved",
+      "featured": false,
+      "views": 0,
+      "created_date": "2026-12-23T09:25:33.399Z",
+      "updated_date": "2026-12-23T09:25:33.399Z"
     }
   ],
   "episodes": [
@@ -962,6 +983,20 @@
       "description": "Episodio 7 de mini Zer0_NadA.",
       "created_date": "2026-12-23T09:20:51.702Z",
       "updated_date": "2026-12-23T09:20:51.702Z"
+    },
+    {
+      "id": "or1yp4zbsmxzxgckn",
+      "series_id": "k65lc3alkmxzxgcif",
+      "season": 1,
+      "season_number": 1,
+      "episode_number": 1,
+      "title": "Que dura mas? Portal 1 o una cachimba",
+      "video_url": "https://www.youtube.com/watch?v=qMkBwP-3sro",
+      "thumbnail_url": "https://i.imgur.com/yhUPElx.png",
+      "duration": "57:52",
+      "description": "El experimento científico definitivo de Aperture Science y Sopa+: ¿qué aguanta más, pasarse Portal 1 o una cachimba?",
+      "created_date": "2026-12-23T09:25:33.479Z",
+      "updated_date": "2026-12-23T09:25:33.479Z"
     }
   ],
   "webapps": [
