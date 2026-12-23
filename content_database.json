@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:01:31.963Z",
+  "updated_at": "2026-12-23T19:01:34.047Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -414,9 +414,9 @@
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com",
       "created_date": "2026-09-13T16:59:59.192Z",
-      "updated_date": "2026-12-07T19:25:32.069Z",
+      "updated_date": "2026-12-23T19:01:33.585Z",
       "featured": false,
-      "trailer_url": "https://www.youtube.com/watch?v=e5SwPTgZMhU&sopa_trailer=1&cuts=14p+6,43p+6,71p+7,87p+5"
+      "trailer_url": "/media/e5SwPTgZMhU.mp4?sopa_trailer=1&cuts=14p+6,43p+6,71p+7,87p+5"
     },
     {
       "seasons": 1,
