@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:33:34.501Z",
+  "updated_at": "2026-12-23T19:00:39.071Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -543,7 +543,7 @@
     {
       "duration": "3037 s",
       "episode_number": 1,
-      "video_url": "https://www.youtube.com/watch?v=FHVCgANukAo&t=477s",
+      "video_url": "/media/FHVCgANukAo.mp4",
       "season": 1,
       "description": "",
       "title": "Numeritos Y Dopamina | Balatro",
@@ -551,10 +551,11 @@
       "series_id": "6a42abc73d8c27acf84344db",
       "id": "6a42ac200cc0e4fc3db3696a",
       "created_date": "2026-06-29T17:32:16.212000",
-      "updated_date": "2026-11-14T23:49:44.273Z",
+      "updated_date": "2026-12-23T19:00:38.608Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
-      "is_sample": false
+      "is_sample": false,
+      "backup_url": "https://www.youtube.com/watch?v=FHVCgANukAo&t=477s"
     },
     {
       "duration": "919 s",
