@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:01:15.006Z",
+  "updated_at": "2026-12-23T19:01:17.141Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -1013,11 +1013,12 @@
       "season_number": 1,
       "episode_number": 5,
       "title": "especial hallowen parte 2 pillando en cubecraft",
-      "video_url": "https://youtu.be/7I6VorPfl2M",
+      "video_url": "/media/7I6VorPfl2M.mp4",
       "thumbnail_url": "https://i.ytimg.com/vi/7I6VorPfl2M/hqdefault.jpg",
       "description": "Segunda parte del especial de Halloween pillando sin piedad en CubeCraft.",
       "created_date": "2026-12-23T09:15:36.930Z",
-      "updated_date": "2026-12-23T09:15:36.930Z"
+      "updated_date": "2026-12-23T19:01:16.676Z",
+      "backup_url": "https://youtu.be/7I6VorPfl2M"
     },
     {
       "id": "vhsycatormxzxab2e",
