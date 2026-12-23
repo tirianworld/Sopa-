@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:52:52.740Z",
+  "updated_at": "2026-12-23T17:54:14.129Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -520,7 +520,7 @@
       "year": "2026",
       "age_rating": "13",
       "seasons": 1,
-      "views": 0,
+      "views": 1,
       "featured": false,
       "status": "approved",
       "tags": [
@@ -536,7 +536,7 @@
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
       "created_date": "2026-12-23T17:52:51.914Z",
-      "updated_date": "2026-12-23T17:52:51.914Z"
+      "updated_date": "2026-12-23T17:54:13.656Z"
     }
   ],
   "episodes": [
