@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:15:04.109Z",
+  "updated_at": "2026-12-23T19:15:06.197Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -913,7 +913,7 @@
     {
       "duration": "742 s",
       "episode_number": 1,
-      "video_url": "https://youtu.be/YV0L98CTQcE",
+      "video_url": "/media/YV0L98CTQcE.mp4",
       "season": 1,
       "description": "",
       "title": "Plano del Agua",
@@ -921,10 +921,11 @@
       "series_id": "6a3e9acb09831d0c6537bdf9",
       "id": "6a3e9b485a5dd8cb0dc80de2",
       "created_date": "2026-06-26T15:31:20.194000",
-      "updated_date": "2026-09-04T12:45:27.541Z",
+      "updated_date": "2026-12-23T19:15:05.732Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
-      "is_sample": false
+      "is_sample": false,
+      "backup_url": "https://youtu.be/YV0L98CTQcE"
     },
     {
       "id": "aodfspz19mx3mqyo3",
