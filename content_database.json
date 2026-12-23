@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:25:14.578Z",
+  "updated_at": "2026-12-23T15:35:06.086Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -337,11 +337,11 @@
         "6a3f97cec50786d4155ac304"
       ],
       "status": "approved",
-      "views": 14,
+      "views": 15,
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com",
       "created_date": "2026-09-10T12:56:48.473Z",
-      "updated_date": "2026-11-25T11:25:14.039Z",
+      "updated_date": "2026-12-23T15:35:05.594Z",
       "featured": false,
       "category_ids": [
         "new_series",
