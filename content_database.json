@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:00:41.200Z",
+  "updated_at": "2026-12-23T19:00:43.381Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -609,7 +609,7 @@
     {
       "duration": "13.00 min",
       "episode_number": 1,
-      "video_url": "https://www.youtube.com/watch?v=_JVU9Wk5QNc",
+      "video_url": "/media/_JVU9Wk5QNc.mp4",
       "season": 1,
       "description": "",
       "title": "SIMULADOR de ser un GNOMO (BURGLIN GNOMES)",
@@ -617,10 +617,11 @@
       "series_id": "6a3f97cec50786d4155ac304",
       "id": "6a3f986f184bcd2105c1b804",
       "created_date": "2026-06-27T09:31:27.781000",
-      "updated_date": "2026-06-27T09:31:56.240000",
+      "updated_date": "2026-12-23T19:00:42.857Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
-      "is_sample": false
+      "is_sample": false,
+      "backup_url": "https://www.youtube.com/watch?v=_JVU9Wk5QNc"
     },
     {
       "duration": "3690 s",
