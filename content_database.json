@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:16:14.267Z",
+  "updated_at": "2026-12-23T13:24:10.640Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -481,6 +481,60 @@
       "views": 15,
       "created_date": "2026-12-23T09:25:33.399Z",
       "updated_date": "2026-12-23T12:43:37.319Z"
+    },
+    {
+      "seasons": 1,
+      "featured": false,
+      "year": "2026",
+      "age_rating": "16",
+      "description": "ha",
+      "title": "Dos TONTOS desactivan una BOMBA....",
+      "thumbnail_url": "https://i.imgur.com/nhi8FrP.png",
+      "horizontal_image_url": "https://i.imgur.com/WWvjctZ.png",
+      "views": 25,
+      "trailer_url": null,
+      "status": "approved",
+      "tags": [],
+      "id": "6a42a5043e4134332f4c81e1",
+      "created_date": "2026-06-29T17:01:56.808000",
+      "updated_date": "2026-11-25T11:44:34.852Z",
+      "created_by_id": "6a3e4fb985107a263e0a7665",
+      "created_by": "superweb.aym.anibal@gmail.com",
+      "is_sample": false,
+      "related_series_ids": [],
+      "category_ids": [
+        "new_series",
+        "coop",
+        "chill"
+      ],
+      "excluded_category_ids": []
+    },
+    {
+      "seasons": 10,
+      "featured": true,
+      "year": "2026",
+      "age_rating": "3",
+      "description": "me cago mucho por el culillo uwu",
+      "title": "Las fantasticas haventuras de mi",
+      "thumbnail_url": "https://cdn.phototourl.com/anon/2026-12-07-a324f22e-8e73-4531-8bef-5b42f4229f77.png",
+      "horizontal_image_url": "https://cdn.phototourl.com/anon/2026-12-07-a324f22e-8e73-4531-8bef-5b42f4229f77.png",
+      "views": 16,
+      "trailer_url": "https://youtu.be/-p_TBe0Re_s?si=zOXnzUi28BfWWd_v",
+      "status": "approved",
+      "tags": [
+        "comediA"
+      ],
+      "id": "6a47f3c413250115d4a88be5",
+      "created_date": "2026-07-03T17:39:16.340000",
+      "updated_date": "2026-12-14T11:58:26.105Z",
+      "created_by_id": "6a3e4fb985107a263e0a7665",
+      "created_by": "superweb.aym.anibal@gmail.com",
+      "is_sample": false,
+      "related_series_ids": [],
+      "category_ids": [],
+      "excluded_category_ids": [
+        "new_series"
+      ]
     }
   ],
   "episodes": [
@@ -984,6 +1038,36 @@
       "description": "A las 2:53 AM, entre papel albal de cocina, gritos de Santi desde la habitación de al lado, hopium de Half-Life 3 y un móvil sin almacenamiento, arranca la carrera definitiva a las 3:30 AM: ¿dura más pasarse Portal 1 o una cachimba de Capo di Capi con pomelo ácido?",
       "created_date": "2026-12-23T09:25:33.479Z",
       "updated_date": "2026-12-23T10:38:17.082Z"
+    },
+    {
+      "duration": "559 s",
+      "episode_number": 1,
+      "video_url": "https://www.youtube.com/watch?v=wC0FAtKKotc&t=186s",
+      "season": 1,
+      "description": "",
+      "title": "Dos TONTOS desactivan una BOMBA....",
+      "thumbnail_url": "https://i.imgur.com/OqzYptx.png",
+      "series_id": "6a42a5043e4134332f4c81e1",
+      "id": "6a42a55a5b1c8eb354ff27ab",
+      "created_date": "2026-06-29T17:03:22.622000",
+      "updated_date": "2026-09-14T12:20:56.293Z",
+      "created_by_id": "6a3e4fb985107a263e0a7665",
+      "created_by": "superweb.aym.anibal@gmail.com",
+      "is_sample": false
+    },
+    {
+      "id": "gxe4d2on8mxckfpte",
+      "series_id": "6a47f3c413250115d4a88be5",
+      "title": "mI NACIMIENTO",
+      "description": "EN este video naci yo uwu",
+      "video_url": "https://youtu.be/iayT9SM7RQE?si=fi2gfEDhHDmg015t",
+      "backup_video_url": "https://youtu.be/Nv6IMCm-LCA?si=9l0XWkaO7B7N_lob",
+      "thumbnail_url": "https://youtu.be/Nv6IMCm-LCA?si=9l0XWkaO7B7N_lob",
+      "duration": "13",
+      "season": 1,
+      "episode_number": 1,
+      "created_date": "2026-12-07T01:02:26.930Z",
+      "updated_date": "2026-12-07T01:06:46.280Z"
     }
   ],
   "webapps": [
@@ -1096,7 +1180,6 @@
       "is_sample": false
     }
   ],
-  "shorts": [],
   "contentRatings": [
     {
       "id": "rating_6a3e7b9f8bd3250673ca6f51_1788534422712",
@@ -1106,39 +1189,6 @@
       "user_id": "user_y2srvc4cu",
       "updated_date": "2026-09-04T15:07:04.494Z",
       "created_date": "2026-09-04T15:07:02.712Z",
-      "created_by_id": "user_y2srvc4cu",
-      "created_by": "norastreable@gmail.com"
-    },
-    {
-      "id": "rating_6a3e9acb09831d0c6537bdf9_1797960782141",
-      "content_id": "6a3e9acb09831d0c6537bdf9",
-      "content_type": "series",
-      "rating": "love",
-      "user_id": "user_y2srvc4cu",
-      "updated_date": "2026-12-22T17:33:02.486Z",
-      "created_date": "2026-12-22T17:33:02.486Z",
-      "created_by_id": "user_y2srvc4cu",
-      "created_by": "norastreable@gmail.com"
-    },
-    {
-      "id": "rating_6a3f97cec50786d4155ac304_1797962655797",
-      "content_id": "6a3f97cec50786d4155ac304",
-      "content_type": "series",
-      "rating": "love",
-      "user_id": "user_y2srvc4cu",
-      "updated_date": "2026-12-22T18:04:15.832Z",
-      "created_date": "2026-12-22T18:04:15.832Z",
-      "created_by_id": "user_y2srvc4cu",
-      "created_by": "norastreable@gmail.com"
-    },
-    {
-      "id": "rating_k65lc3alkmxzxgcif_1798026801750",
-      "content_id": "k65lc3alkmxzxgcif",
-      "content_type": "series",
-      "rating": "like",
-      "user_id": "user_y2srvc4cu",
-      "updated_date": "2026-12-23T11:53:22.693Z",
-      "created_date": "2026-12-23T11:53:22.693Z",
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com"
     }
