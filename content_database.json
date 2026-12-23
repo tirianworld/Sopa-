@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:01:17.141Z",
+  "updated_at": "2026-12-23T19:01:19.243Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -1027,11 +1027,12 @@
       "season_number": 1,
       "episode_number": 6,
       "title": "parte 3 halloween",
-      "video_url": "https://youtu.be/Cxn1BLnEbYo",
+      "video_url": "/media/Cxn1BLnEbYo.mp4",
       "thumbnail_url": "https://i.ytimg.com/vi/Cxn1BLnEbYo/hqdefault.jpg",
       "description": "Episodio 6 de mini Zer0_NadA.",
       "created_date": "2026-12-23T09:20:51.590Z",
-      "updated_date": "2026-12-23T09:20:51.590Z"
+      "updated_date": "2026-12-23T19:01:18.777Z",
+      "backup_url": "https://youtu.be/Cxn1BLnEbYo"
     },
     {
       "id": "5qjo3lbufmxzxab5i",
