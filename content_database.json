@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:00:58.135Z",
+  "updated_at": "2026-12-23T19:01:00.243Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -808,7 +808,7 @@
       "series_id": "loi58esm1mu027plk",
       "title": "NO QUERIAN DE NUESTRA SUSTANCIA - EP2",
       "description": "Otro episodio épico de Schedule I\n",
-      "video_url": "https://www.youtube.com/watch?v=JHXHf0Ca-Cc&t=55s",
+      "video_url": "/media/JHXHf0Ca-Cc.mp4",
       "thumbnail_url": "https://i.imgur.com/oQubaQ6.png",
       "duration": "586 s",
       "season": 1,
@@ -817,7 +817,8 @@
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com",
       "created_date": "2026-09-20T19:15:23.981Z",
-      "updated_date": "2026-11-14T23:39:03.012Z"
+      "updated_date": "2026-12-23T19:00:59.778Z",
+      "backup_url": "https://www.youtube.com/watch?v=JHXHf0Ca-Cc&t=55s"
     },
     {
       "duration": "428 s",
