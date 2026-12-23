@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:48:56.759Z",
+  "updated_at": "2026-12-23T11:49:00.444Z",
   "users": [
     {
       "id": "6a3e4fb985107a263e0a7665",
@@ -41,13 +41,12 @@
           "color": "from-amber-400 to-orange-500",
           "isKids": false,
           "navbar_items": [
-            "/catalogo",
-            "/novedades"
+            "/catalogo"
           ]
         }
       ],
-      "profiles_updated_at": "2026-12-23T11:48:54.814Z",
-      "updated_date": "2026-12-23T11:48:54.814Z"
+      "profiles_updated_at": "2026-12-23T11:48:58.496Z",
+      "updated_date": "2026-12-23T11:48:58.496Z"
     },
     {
       "id": "user_2yjkrnmkp",
