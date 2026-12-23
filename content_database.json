@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:00:56.030Z",
+  "updated_at": "2026-12-23T19:00:58.135Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -776,7 +776,7 @@
       "series_id": "loi58esm1mu027plk",
       "title": "NOS QUIEREN TOCAR FUERTEMENTE - SCHEDULE I EP1",
       "description": "",
-      "video_url": "https://www.youtube.com/watch?v=e5SwPTgZMhU",
+      "video_url": "/media/e5SwPTgZMhU.mp4",
       "thumbnail_url": "https://i.imgur.com/f9ca7YF.png",
       "duration": "907 s",
       "season": 1,
@@ -784,7 +784,8 @@
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com",
       "created_date": "2026-09-13T17:14:52.647Z",
-      "updated_date": "2026-09-15T09:38:50.315Z"
+      "updated_date": "2026-12-23T19:00:57.669Z",
+      "backup_url": "https://www.youtube.com/watch?v=e5SwPTgZMhU"
     },
     {
       "id": "9jpnu4xfvmu90dkxn",
