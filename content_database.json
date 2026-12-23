@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:53:05.039Z",
+  "updated_at": "2026-12-23T11:53:23.142Z",
   "movies": [],
   "series": [
     {
@@ -1142,6 +1142,17 @@
       "user_id": "user_y2srvc4cu",
       "updated_date": "2026-12-22T18:04:15.832Z",
       "created_date": "2026-12-22T18:04:15.832Z",
+      "created_by_id": "user_y2srvc4cu",
+      "created_by": "norastreable@gmail.com"
+    },
+    {
+      "id": "rating_k65lc3alkmxzxgcif_1798026801750",
+      "content_id": "k65lc3alkmxzxgcif",
+      "content_type": "series",
+      "rating": "like",
+      "user_id": "user_y2srvc4cu",
+      "updated_date": "2026-12-23T11:53:22.693Z",
+      "created_date": "2026-12-23T11:53:22.693Z",
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com"
     }
