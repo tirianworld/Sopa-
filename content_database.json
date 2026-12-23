@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:15:14.677Z",
+  "updated_at": "2026-12-23T19:15:16.843Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -183,12 +183,12 @@
       "thumbnail_url": "https://i.imgur.com/qFRUSGa.png",
       "horizontal_image_url": "https://i.imgur.com/TLdeWqH.png",
       "views": 31,
-      "trailer_url": "https://www.youtube.com/watch?v=XNwMGyQn8Dw&sopa_trailer=1&cuts=15p+6,44p+7,72p+7,86p+5",
+      "trailer_url": "/media/XNwMGyQn8Dw.mp4?sopa_trailer=1&cuts=15p+6,44p+7,72p+7,86p+5",
       "status": "approved",
       "tags": [],
       "id": "6a4060fd82bb14418f6c19fa",
       "created_date": "2026-06-27T23:47:09.946000",
-      "updated_date": "2026-12-23T18:01:54.749Z",
+      "updated_date": "2026-12-23T19:15:16.325Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
