@@ -1,35 +1,6 @@
 {
-  "updated_at": "2026-12-23T09:53:50.110Z",
-  "movies": [
-    {
-      "id": "qq2x7bbeymxzyd94k",
-      "title": "Hola prueba",
-      "description": "desc",
-      "thumbnail_url": "https://hola.com",
-      "horizontal_image_url": "https://hola.com",
-      "video_url": "https://hola.com",
-      "backup_video_url": "https://hola.com",
-      "trailer_url": "https://hola.com",
-      "year": "2026",
-      "age_rating": "13",
-      "duration": "1h45m",
-      "tags": [
-        "Cooperativo",
-        "Terror"
-      ],
-      "category_ids": [
-        "coop",
-        "horror"
-      ],
-      "excluded_category_ids": [],
-      "status": "approved",
-      "views": 1,
-      "created_by_id": "user_cvb5ft47u",
-      "created_by": "cnuoynxwhsqizkbwuw@gonrr.net",
-      "created_date": "2026-12-23T09:51:08.660Z",
-      "updated_date": "2026-12-23T09:53:46.003Z"
-    }
-  ],
+  "updated_at": "2026-12-23T09:53:52.561Z",
+  "movies": [],
   "series": [
     {
       "seasons": 1,
