@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:01:05.417Z",
+  "updated_at": "2026-12-23T09:11:04.665Z",
   "movies": [],
   "series": [
     {
@@ -295,12 +295,12 @@
       "title": "¿Que coño es? D&D Edition",
       "thumbnail_url": "https://i.imgur.com/K9kKzOi.png",
       "horizontal_image_url": "https://i.imgur.com/VqU5TRO.png",
-      "views": 28,
+      "views": 29,
       "status": "approved",
       "tags": [],
       "id": "6a3e50d7e936b779ece0952f",
       "created_date": "2026-06-26T10:13:43.807000",
-      "updated_date": "2026-12-22T15:59:58.772Z",
+      "updated_date": "2026-12-23T09:11:04.204Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
