@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:00:53.925Z",
+  "updated_at": "2026-12-23T19:00:56.030Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -743,7 +743,7 @@
       "series_id": "jjeoy7fjqmtznybat",
       "title": "HOLLOW KNIGHT 1. Con GILGAMESH (Presentando el canal y poco mas).",
       "description": "",
-      "video_url": "https://www.youtube.com/watch?v=XhGKD8jaCDI",
+      "video_url": "/media/XhGKD8jaCDI.mp4",
       "thumbnail_url": "https://i.imgur.com/UsuWfuY.png",
       "duration": "1121 s",
       "season": 1,
@@ -752,7 +752,8 @@
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com",
       "created_date": "2026-09-13T10:23:05.774Z",
-      "updated_date": "2026-09-21T16:39:06.714Z"
+      "updated_date": "2026-12-23T19:00:55.570Z",
+      "backup_url": "https://www.youtube.com/watch?v=XhGKD8jaCDI"
     },
     {
       "id": "0l5cs4q80mtzo4d6i",
