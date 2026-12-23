@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-23T13:14:47.476Z",
-  "movies": [],
+  "updated_at": "2026-12-23T13:15:52.736Z",
+  "movies": [
+    {
+      "id": "oguwnnsswmy05oj3u",
+      "title": "Dos TONTOS desactivan una BOMBA....",
+      "description": "Una bomba a punto de estallar, un manual lleno de instrucciones complicadas y dos cerebros compartiendo una sola neurona bajo presión. Mientras uno intenta explicar qué cables ve sin confundir el azul con el morado, el otro lee la página equivocada con la tranquilidad de quien tiene todo el tiempo del mundo. Dos tontos, un temporizador implacable y la certeza absoluta de que cortar el cable correcto será pura cuestión de suerte.",
+      "thumbnail_url": "https://i.imgur.com/nhi8FrP.png",
+      "horizontal_image_url": "https://i.imgur.com/WWvjctZ.png",
+      "video_url": "https://www.youtube.com/watch?v=wC0FAtKKotc",
+      "trailer_url": "https://www.youtube.com/watch?v=wC0FAtKKotc&sopa_trailer=1&cuts=186+6,52p+6,79p+7,90p+5",
+      "duration": "9 min",
+      "year": "2026",
+      "age_rating": "16",
+      "views": 27,
+      "featured": false,
+      "status": "approved",
+      "tags": [
+        "Comedia",
+        "Cooperativo"
+      ],
+      "category_ids": [
+        "coop",
+        "chill"
+      ],
+      "created_by_id": "6a3e4fb985107a263e0a7665",
+      "created_by": "superweb.aym.anibal@gmail.com",
+      "is_sample": false,
+      "created_date": "2026-12-23T13:15:52.122Z",
+      "updated_date": "2026-12-23T13:15:52.122Z"
+    }
+  ],
   "series": [
     {
       "seasons": 1,
@@ -112,33 +141,6 @@
         "chill",
         "solo",
         "strategy"
-      ],
-      "excluded_category_ids": []
-    },
-    {
-      "seasons": 1,
-      "featured": false,
-      "year": "2026",
-      "age_rating": "16",
-      "description": "Una bomba a punto de estallar, un manual lleno de instrucciones complicadas y dos cerebros compartiendo una sola neurona bajo presión. Mientras uno intenta explicar qué cables ve sin confundir el azul con el morado, el otro lee la página equivocada con la tranquilidad de quien tiene todo el tiempo del mundo. Dos tontos, un temporizador implacable y la certeza absoluta de que cortar el cable correcto será pura cuestión de suerte.",
-      "title": "Dos TONTOS desactivan una BOMBA....",
-      "thumbnail_url": "https://i.imgur.com/nhi8FrP.png",
-      "horizontal_image_url": "https://i.imgur.com/WWvjctZ.png",
-      "views": 27,
-      "trailer_url": "https://www.youtube.com/watch?v=wC0FAtKKotc&sopa_trailer=1&cuts=186+6,52p+6,79p+7,90p+5",
-      "status": "approved",
-      "tags": [],
-      "id": "6a42a5043e4134332f4c81e1",
-      "created_date": "2026-06-29T17:01:56.808000",
-      "updated_date": "2026-12-23T13:14:47.018Z",
-      "created_by_id": "6a3e4fb985107a263e0a7665",
-      "created_by": "superweb.aym.anibal@gmail.com",
-      "is_sample": false,
-      "related_series_ids": [],
-      "category_ids": [
-        "new_series",
-        "coop",
-        "chill"
       ],
       "excluded_category_ids": []
     },
@@ -494,22 +496,6 @@
       "id": "6a42ac200cc0e4fc3db3696a",
       "created_date": "2026-06-29T17:32:16.212000",
       "updated_date": "2026-11-14T23:49:44.273Z",
-      "created_by_id": "6a3e4fb985107a263e0a7665",
-      "created_by": "superweb.aym.anibal@gmail.com",
-      "is_sample": false
-    },
-    {
-      "duration": "559 s",
-      "episode_number": 1,
-      "video_url": "https://www.youtube.com/watch?v=wC0FAtKKotc&t=186s",
-      "season": 1,
-      "description": "",
-      "title": "Dos TONTOS desactivan una BOMBA....",
-      "thumbnail_url": "https://i.imgur.com/OqzYptx.png",
-      "series_id": "6a42a5043e4134332f4c81e1",
-      "id": "6a42a55a5b1c8eb354ff27ab",
-      "created_date": "2026-06-29T17:03:22.622000",
-      "updated_date": "2026-09-14T12:20:56.293Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false
