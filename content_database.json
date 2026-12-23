@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:15:08.349Z",
+  "updated_at": "2026-12-23T19:15:10.426Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -1009,11 +1009,12 @@
       "season_number": 1,
       "episode_number": 4,
       "title": "especial halloween parte 1 empieza los juegos del craft",
-      "video_url": "https://youtu.be/KnYOzRhl98U",
+      "video_url": "/media/KnYOzRhl98U.mp4",
       "thumbnail_url": "https://i.ytimg.com/vi/KnYOzRhl98U/hqdefault.jpg",
       "description": "Primera parte del especial de Halloween: arrancan los juegos del craft.",
       "created_date": "2026-12-23T09:15:36.853Z",
-      "updated_date": "2026-12-23T09:15:36.853Z"
+      "updated_date": "2026-12-23T19:15:09.957Z",
+      "backup_url": "https://youtu.be/KnYOzRhl98U"
     },
     {
       "id": "3wu6ax5u3mxzx3k9u",
