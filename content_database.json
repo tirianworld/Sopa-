@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:15:23.104Z",
+  "updated_at": "2026-12-23T19:20:29.383Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -578,7 +578,7 @@
     {
       "duration": "906 s",
       "episode_number": 1,
-      "video_url": "https://www.youtube.com/watch?v=yUuGLDxzfoc&t=4s",
+      "video_url": "/media/yUuGLDxzfoc.mp4",
       "season": 1,
       "description": "",
       "title": "Diciendo TODOS los PAISES del MUNDO (apto para TDAH)",
@@ -586,10 +586,11 @@
       "series_id": "6a4298b36a93b1ad8806d3fd",
       "id": "6a429918ab770c761f4338d7",
       "created_date": "2026-06-29T16:11:04.022000",
-      "updated_date": "2026-11-14T23:13:19.290Z",
+      "updated_date": "2026-12-23T19:20:28.916Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
-      "is_sample": false
+      "is_sample": false,
+      "backup_url": "https://www.youtube.com/watch?v=yUuGLDxzfoc&t=4s"
     },
     {
       "duration": "1112 s",
