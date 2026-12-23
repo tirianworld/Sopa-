@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:01:02.348Z",
+  "updated_at": "2026-12-23T19:01:04.459Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -856,7 +856,7 @@
     {
       "duration": "10.19 min",
       "episode_number": 4,
-      "video_url": "https://youtu.be/ZTHgGdLNsuE",
+      "video_url": "/media/ZTHgGdLNsuE.mp4",
       "season": 1,
       "description": "",
       "title": "Plano del Fuego",
@@ -864,10 +864,11 @@
       "series_id": "6a3e9acb09831d0c6537bdf9",
       "id": "6a3e9c0e8d80654867e61b4e",
       "created_date": "2026-06-26T15:34:38.426000",
-      "updated_date": "2026-06-26T15:37:47.129000",
+      "updated_date": "2026-12-23T19:01:03.990Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
-      "is_sample": false
+      "is_sample": false,
+      "backup_url": "https://youtu.be/ZTHgGdLNsuE"
     },
     {
       "duration": "8.25 min",
