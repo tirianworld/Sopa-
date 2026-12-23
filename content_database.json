@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:20:29.383Z",
+  "updated_at": "2026-12-23T19:20:31.496Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -765,7 +765,7 @@
       "series_id": "jjeoy7fjqmtznybat",
       "title": "ESTO HA SIDO UNA MALA IDEA | HOLLOW KNIGHT 2. (Gilgamesh)",
       "description": "",
-      "video_url": "https://www.youtube.com/watch?v=93P6_kL3U5g&t=1018s",
+      "video_url": "/media/93P6_kL3U5g.mp4",
       "thumbnail_url": "https://i.imgur.com/Sq7b0HH.png",
       "duration": "1184 s",
       "season": 1,
@@ -774,7 +774,8 @@
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com",
       "created_date": "2026-09-13T10:25:28.506Z",
-      "updated_date": "2026-09-14T15:30:44.104Z"
+      "updated_date": "2026-12-23T19:20:31.030Z",
+      "backup_url": "https://www.youtube.com/watch?v=93P6_kL3U5g&t=1018s"
     },
     {
       "id": "agzkil0d8mu02quzr",
