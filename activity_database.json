@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:55:44.448Z",
+  "updated_at": "2026-12-23T12:15:42.333Z",
   "watchProgress": [
     {
       "id": "ibvxgks5dmtqdgqz1",
@@ -307,6 +307,20 @@
       "created_by": "norastreable@gmail.com",
       "created_date": "2026-12-23T10:36:41.849Z",
       "updated_date": "2026-12-23T11:55:42.899Z"
+    },
+    {
+      "id": "ac3es1jl3my03j3i0",
+      "content_id": "6a429918ab770c761f4338d7",
+      "content_type": "series",
+      "series_id": "6a4298b36a93b1ad8806d3fd",
+      "user_id": "user_y2srvc4cu",
+      "profile_id": "p_1790261708907_aqzr",
+      "position": 41,
+      "duration": 905,
+      "created_by_id": "user_y2srvc4cu",
+      "created_by": "norastreable@gmail.com",
+      "created_date": "2026-12-23T12:15:39.384Z",
+      "updated_date": "2026-12-23T12:15:40.773Z"
     }
   ],
   "myList": [
