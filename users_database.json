@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:29:53.528Z",
+  "updated_at": "2026-12-23T11:48:30.234Z",
   "users": [
     {
       "id": "6a3e4fb985107a263e0a7665",
@@ -34,16 +34,23 @@
       "password": "scrypt$c1df3b7c2e98f46b49951812bbce964f$ab6ca77dedafd26fe316bf81d32ec01673311b473cc9823ac2854f584783df7ddb97dc7a63bd10692059be746dd7e6230bf9ed76c43a6b3da5503736e6d10ef2",
       "profiles": [
         {
+          "id": "p_1790261708907_aqzr",
           "name": "Aníbal",
           "avatar": "",
           "avatar_url": "/api/avatars/image/ykhvhahnumtehoj0c.webp",
           "color": "from-amber-400 to-orange-500",
           "isKids": false,
-          "id": "p_1790261708907_aqzr"
+          "navbar_items": [
+            "/catalogo",
+            "/shorts",
+            "/novedades",
+            "/watch/247",
+            "/descargas"
+          ]
         }
       ],
-      "profiles_updated_at": "2026-12-22T16:03:54.528Z",
-      "updated_date": "2026-12-22T16:03:54.528Z"
+      "profiles_updated_at": "2026-12-23T11:48:28.144Z",
+      "updated_date": "2026-12-23T11:48:28.144Z"
     },
     {
       "id": "user_2yjkrnmkp",
