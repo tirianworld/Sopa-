@@ -1,35 +1,6 @@
 {
-  "updated_at": "2026-12-23T09:54:51.311Z",
-  "movies": [
-    {
-      "id": "hnpt51ouamxzyhz4c",
-      "title": "EteSech",
-      "description": "ss",
-      "thumbnail_url": "https://hola.com",
-      "horizontal_image_url": "https://hola.com",
-      "video_url": "https://hola.com",
-      "backup_video_url": "https://hola.com",
-      "trailer_url": "https://hola.com",
-      "year": "2026",
-      "age_rating": "13",
-      "duration": "1h45m",
-      "tags": [
-        "Terror",
-        "D&D"
-      ],
-      "category_ids": [
-        "horror",
-        "dnd"
-      ],
-      "excluded_category_ids": [],
-      "status": "approved",
-      "views": 0,
-      "created_by_id": "user_cvb5ft47u",
-      "created_by": "cnuoynxwhsqizkbwuw@gonrr.net",
-      "created_date": "2026-12-23T09:54:48.972Z",
-      "updated_date": "2026-12-23T09:54:48.972Z"
-    }
-  ],
+  "updated_at": "2026-12-23T09:56:08.710Z",
+  "movies": [],
   "series": [
     {
       "seasons": 1,
