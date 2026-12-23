@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:01:38.296Z",
+  "updated_at": "2026-12-23T19:14:53.540Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -594,7 +594,7 @@
     {
       "duration": "1112 s",
       "episode_number": 1,
-      "video_url": "https://youtu.be/XNwMGyQn8Dw",
+      "video_url": "/media/XNwMGyQn8Dw.mp4",
       "season": 1,
       "description": "",
       "title": "Mazmorreo Autistoide | WOW",
@@ -602,10 +602,11 @@
       "series_id": "6a4060fd82bb14418f6c19fa",
       "id": "6a4061288ffc9c309694d8ab",
       "created_date": "2026-06-27T23:47:52.236000",
-      "updated_date": "2026-09-19T03:26:24.935Z",
+      "updated_date": "2026-12-23T19:14:53.073Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
-      "is_sample": false
+      "is_sample": false,
+      "backup_url": "https://youtu.be/XNwMGyQn8Dw"
     },
     {
       "duration": "13.00 min",
