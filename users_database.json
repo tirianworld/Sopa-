@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:48:41.531Z",
+  "updated_at": "2026-12-23T11:48:45.743Z",
   "users": [
     {
       "id": "6a3e4fb985107a263e0a7665",
@@ -43,13 +43,12 @@
           "navbar_items": [
             "/catalogo",
             "/novedades",
-            "/watch/247",
             "/descargas"
           ]
         }
       ],
-      "profiles_updated_at": "2026-12-23T11:48:39.433Z",
-      "updated_date": "2026-12-23T11:48:39.433Z"
+      "profiles_updated_at": "2026-12-23T11:48:43.830Z",
+      "updated_date": "2026-12-23T11:48:43.830Z"
     },
     {
       "id": "user_2yjkrnmkp",
