@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:52:59.270Z",
+  "updated_at": "2026-12-23T09:53:36.509Z",
   "movies": [
     {
       "id": "qq2x7bbeymxzyd94k",
@@ -22,12 +22,12 @@
         "horror"
       ],
       "excluded_category_ids": [],
-      "status": "approved",
+      "status": "pending",
       "views": 1,
       "created_by_id": "user_cvb5ft47u",
       "created_by": "cnuoynxwhsqizkbwuw@gonrr.net",
       "created_date": "2026-12-23T09:51:08.660Z",
-      "updated_date": "2026-12-23T09:52:58.807Z"
+      "updated_date": "2026-12-23T09:53:36.040Z"
     }
   ],
   "series": [
