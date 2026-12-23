@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:53:47.407Z",
+  "updated_at": "2026-12-23T09:53:50.110Z",
   "movies": [
     {
       "id": "qq2x7bbeymxzyd94k",
@@ -502,11 +502,11 @@
         "Puzzle",
         "Un Solo Miembro"
       ],
-      "status": "pending",
+      "status": "approved",
       "featured": false,
       "views": 2,
       "created_date": "2026-12-23T09:25:33.399Z",
-      "updated_date": "2026-12-23T09:53:42.657Z"
+      "updated_date": "2026-12-23T09:53:47.114Z"
     },
     {
       "seasons": 10,
