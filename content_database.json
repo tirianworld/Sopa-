@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:38:17.551Z",
+  "updated_at": "2026-12-23T10:41:22.397Z",
   "movies": [],
   "series": [
     {
@@ -300,7 +300,7 @@
       "tags": [],
       "id": "6a3e50d7e936b779ece0952f",
       "created_date": "2026-06-26T10:13:43.807000",
-      "updated_date": "2026-12-23T10:17:27.646Z",
+      "updated_date": "2026-12-23T10:41:21.657Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
@@ -313,7 +313,8 @@
         "action"
       ],
       "excluded_category_ids": [],
-      "trailer_url": "https://www.youtube.com/watch?v=voionx6nvNU&sopa_trailer=1&cuts=12p+7,45p+7,78p+7"
+      "trailer_url": "https://www.youtube.com/watch?v=voionx6nvNU&sopa_trailer=1&cuts=12p+7,45p+7,78p+7",
+      "exclude_from_247": true
     },
     {
       "id": "i6e7110nymtvj7fbt",
@@ -428,7 +429,7 @@
       "tags": [],
       "id": "6a3e9acb09831d0c6537bdf9",
       "created_date": "2026-06-26T15:29:15.179000",
-      "updated_date": "2026-12-13T20:58:52.200Z",
+      "updated_date": "2026-12-23T10:41:21.864Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
