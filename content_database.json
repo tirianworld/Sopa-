@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:01:10.773Z",
+  "updated_at": "2026-12-23T19:01:12.899Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -972,11 +972,12 @@
       "season_number": 1,
       "episode_number": 2,
       "title": "STAR WARS™ Battlefront™ II carniceria ._. Metalica?",
-      "video_url": "https://youtu.be/KbAEPqP4c3A",
+      "video_url": "/media/KbAEPqP4c3A.mp4",
       "thumbnail_url": "https://i.ytimg.com/vi/KbAEPqP4c3A/hqdefault.jpg",
       "description": "Sables láser, blásters y una carnicería metálica en una galaxia muy, muy lejana.",
       "created_date": "2026-12-23T09:15:36.701Z",
-      "updated_date": "2026-12-23T09:15:36.701Z"
+      "updated_date": "2026-12-23T19:01:12.430Z",
+      "backup_url": "https://youtu.be/KbAEPqP4c3A"
     },
     {
       "id": "tk60pa0rqmxzx3k5t",
