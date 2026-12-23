@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:48:45.743Z",
+  "updated_at": "2026-12-23T11:48:49.534Z",
   "users": [
     {
       "id": "6a3e4fb985107a263e0a7665",
@@ -42,13 +42,12 @@
           "isKids": false,
           "navbar_items": [
             "/catalogo",
-            "/novedades",
-            "/descargas"
+            "/novedades"
           ]
         }
       ],
-      "profiles_updated_at": "2026-12-23T11:48:43.830Z",
-      "updated_date": "2026-12-23T11:48:43.830Z"
+      "profiles_updated_at": "2026-12-23T11:48:47.792Z",
+      "updated_date": "2026-12-23T11:48:47.792Z"
     },
     {
       "id": "user_2yjkrnmkp",
