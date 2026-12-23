@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:00:47.602Z",
+  "updated_at": "2026-12-23T19:00:49.716Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -660,7 +660,7 @@
     {
       "duration": "5.02",
       "episode_number": 2,
-      "video_url": "https://www.youtube.com/watch?v=ppot1VWsDvU&t=83s",
+      "video_url": "/media/ppot1VWsDvU.mp4",
       "season": 1,
       "description": "",
       "title": "sekiro final de parte 1",
@@ -668,10 +668,11 @@
       "series_id": "6a3e5a9b369176346576fdff",
       "id": "6a3e60efe1e57c8025ee3ebf",
       "created_date": "2026-06-26T11:22:23.123000",
-      "updated_date": "2026-06-26T11:22:23.123000",
+      "updated_date": "2026-12-23T19:00:49.238Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
-      "is_sample": false
+      "is_sample": false,
+      "backup_url": "https://www.youtube.com/watch?v=ppot1VWsDvU&t=83s"
     },
     {
       "duration": "1995 s",
