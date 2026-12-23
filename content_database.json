@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:01:29.860Z",
+  "updated_at": "2026-12-23T19:01:31.963Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -375,7 +375,7 @@
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com",
       "created_date": "2026-09-13T10:20:46.133Z",
-      "updated_date": "2026-12-23T12:27:22.498Z",
+      "updated_date": "2026-12-23T19:01:31.497Z",
       "featured": false,
       "category_ids": [
         "new_series",
@@ -384,7 +384,7 @@
         "action"
       ],
       "excluded_category_ids": [],
-      "trailer_url": "https://www.youtube.com/watch?v=XhGKD8jaCDI&sopa_trailer=1&cuts=18p+6,46p+6,73p+7,88p+5"
+      "trailer_url": "/media/XhGKD8jaCDI.mp4?sopa_trailer=1&cuts=18p+6,46p+6,73p+7,88p+5"
     },
     {
       "id": "loi58esm1mu027plk",
