@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:20:31.496Z",
+  "updated_at": "2026-12-23T19:20:33.588Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -1053,11 +1053,12 @@
       "season_number": 1,
       "episode_number": 7,
       "title": "los juegos del craft ep2  -doble filo y el hombre lobo auuu-",
-      "video_url": "https://youtu.be/-qZXFs667wM",
+      "video_url": "/media/-qZXFs667wM.mp4",
       "thumbnail_url": "https://i.ytimg.com/vi/-qZXFs667wM/hqdefault.jpg",
       "description": "Episodio 7 de mini Zer0_NadA.",
       "created_date": "2026-12-23T09:20:51.702Z",
-      "updated_date": "2026-12-23T09:20:51.702Z"
+      "updated_date": "2026-12-23T19:20:33.125Z",
+      "backup_url": "https://youtu.be/-qZXFs667wM"
     },
     {
       "id": "or1yp4zbsmxzxgckn",
