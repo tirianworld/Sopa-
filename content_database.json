@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:18:34.232Z",
+  "updated_at": "2026-12-23T09:20:52.161Z",
   "movies": [],
   "series": [
     {
@@ -936,6 +936,32 @@
       "description": "Segunda parte del especial de Halloween pillando sin piedad en CubeCraft.",
       "created_date": "2026-12-23T09:15:36.930Z",
       "updated_date": "2026-12-23T09:15:36.930Z"
+    },
+    {
+      "id": "vhsycatormxzxab2e",
+      "series_id": "f9mfkt0l4mxzx3jw8",
+      "season": 1,
+      "season_number": 1,
+      "episode_number": 6,
+      "title": "parte 3 halloween",
+      "video_url": "https://youtu.be/Cxn1BLnEbYo",
+      "thumbnail_url": "https://i.ytimg.com/vi/Cxn1BLnEbYo/hqdefault.jpg",
+      "description": "Episodio 6 de mini Zer0_NadA.",
+      "created_date": "2026-12-23T09:20:51.590Z",
+      "updated_date": "2026-12-23T09:20:51.590Z"
+    },
+    {
+      "id": "5qjo3lbufmxzxab5i",
+      "series_id": "f9mfkt0l4mxzx3jw8",
+      "season": 1,
+      "season_number": 1,
+      "episode_number": 7,
+      "title": "los juegos del craft ep2  -doble filo y el hombre lobo auuu-",
+      "video_url": "https://youtu.be/-qZXFs667wM",
+      "thumbnail_url": "https://i.ytimg.com/vi/-qZXFs667wM/hqdefault.jpg",
+      "description": "Episodio 7 de mini Zer0_NadA.",
+      "created_date": "2026-12-23T09:20:51.702Z",
+      "updated_date": "2026-12-23T09:20:51.702Z"
     }
   ],
   "webapps": [
