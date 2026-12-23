@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:17:03.115Z",
+  "updated_at": "2026-12-23T12:17:50.434Z",
   "movies": [],
   "series": [
     {
@@ -151,12 +151,12 @@
       "title": "Test de Autismo",
       "thumbnail_url": "https://i.imgur.com/lvobLM8.png",
       "horizontal_image_url": "https://i.imgur.com/WNSwdUY.png",
-      "views": 62,
+      "views": 65,
       "status": "approved",
       "tags": [],
       "id": "6a4298b36a93b1ad8806d3fd",
       "created_date": "2026-06-29T16:09:23.957000",
-      "updated_date": "2026-12-23T10:11:28.212Z",
+      "updated_date": "2026-12-23T12:15:47.630Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
@@ -476,29 +476,9 @@
       ],
       "status": "approved",
       "featured": false,
-      "views": 12,
+      "views": 13,
       "created_date": "2026-12-23T09:25:33.399Z",
-      "updated_date": "2026-12-23T11:55:45.964Z"
-    },
-    {
-      "seasons": 1,
-      "featured": false,
-      "year": "2026",
-      "age_rating": "16",
-      "description": "",
-      "title": "sdds",
-      "thumbnail_url": "",
-      "horizontal_image_url": "",
-      "views": 0,
-      "trailer_url": "",
-      "status": "pending",
-      "tags": [],
-      "id": "6a47f3c413250115d4a88be5",
-      "created_date": "2026-07-03T17:39:16.340000",
-      "updated_date": "2026-07-03T17:39:16.340000",
-      "created_by_id": "6a3e4fb985107a263e0a7665",
-      "created_by": "superweb.aym.anibal@gmail.com",
-      "is_sample": false
+      "updated_date": "2026-12-23T12:17:49.960Z"
     }
   ],
   "episodes": [
@@ -1130,6 +1110,7 @@
       "is_sample": false
     }
   ],
+  "shorts": [],
   "contentRatings": [
     {
       "id": "rating_6a3e7b9f8bd3250673ca6f51_1788534422712",
@@ -1139,6 +1120,39 @@
       "user_id": "user_y2srvc4cu",
       "updated_date": "2026-09-04T15:07:04.494Z",
       "created_date": "2026-09-04T15:07:02.712Z",
+      "created_by_id": "user_y2srvc4cu",
+      "created_by": "norastreable@gmail.com"
+    },
+    {
+      "id": "rating_6a3e9acb09831d0c6537bdf9_1797960782141",
+      "content_id": "6a3e9acb09831d0c6537bdf9",
+      "content_type": "series",
+      "rating": "love",
+      "user_id": "user_y2srvc4cu",
+      "updated_date": "2026-12-22T17:33:02.486Z",
+      "created_date": "2026-12-22T17:33:02.486Z",
+      "created_by_id": "user_y2srvc4cu",
+      "created_by": "norastreable@gmail.com"
+    },
+    {
+      "id": "rating_6a3f97cec50786d4155ac304_1797962655797",
+      "content_id": "6a3f97cec50786d4155ac304",
+      "content_type": "series",
+      "rating": "love",
+      "user_id": "user_y2srvc4cu",
+      "updated_date": "2026-12-22T18:04:15.832Z",
+      "created_date": "2026-12-22T18:04:15.832Z",
+      "created_by_id": "user_y2srvc4cu",
+      "created_by": "norastreable@gmail.com"
+    },
+    {
+      "id": "rating_k65lc3alkmxzxgcif_1798026801750",
+      "content_id": "k65lc3alkmxzxgcif",
+      "content_type": "series",
+      "rating": "like",
+      "user_id": "user_y2srvc4cu",
+      "updated_date": "2026-12-23T11:53:22.693Z",
+      "created_date": "2026-12-23T11:53:22.693Z",
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com"
     }
