@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:34:58.577Z",
+  "updated_at": "2026-12-23T09:36:34.931Z",
   "movies": [],
   "series": [
     {
@@ -461,7 +461,7 @@
     {
       "id": "k65lc3alkmxzxgcif",
       "title": "Portal",
-      "description": "En las instalaciones de Aperture Science se han hecho experimentos científicos muy serios, pero ninguno tan trascendental como este: ¿qué dura más, pasarse Portal 1 entero o una cachimba bien cargada? Entre portales azules y naranjas, físicas imposibles, comentarios pasivo-agresivos de GLaDOS y caladas estratégicas entre cámara y cámara, esta serie original de Sopa+ demuestra que la ciencia avanza mucho mejor con humo y cero paciencia.",
+      "description": "Son las 2:53 de la mañana, mañana no se trabaja y, en lugar de dormir como una persona normal, la decisión lógica es preparar una cachimba sabor \"Coca-Cola con pomelo\" usando papel albal de cocina doblado en cuatro mientras Santi grita en la habitación de al lado tras comerse un spoiler de Doomsday. A las 3:30 arranca el experimento científico definitivo: ¿se acaba antes la shisha o un speedrun cagado de Portal 1?\n\nEntre atascos en las cámaras, el móvil quedándose sin espacio para grabar la cachimba, monólogos desesperados de hopium por Half-Life 3 y la profecía autocumplida de que \"esto acabará en Sopa+ sin mi permiso y con una portada hecha con IA por el grandioso Zer0 NadA\", esta serie demuestra a las 4:22 de la madrugada que la ciencia avanza mejor entre caladas y conversaciones que nadie está escuchando.",
       "thumbnail_url": "/posters/portal-sopa.jpg",
       "horizontal_image_url": "https://i.imgur.com/yhUPElx.png",
       "trailer_url": "https://www.youtube.com/watch?v=qMkBwP-3sro&sopa_trailer=1&cuts=15p+6,48p+7,78p+7",
@@ -477,7 +477,7 @@
       "featured": false,
       "views": 2,
       "created_date": "2026-12-23T09:25:33.399Z",
-      "updated_date": "2026-12-23T09:34:58.105Z"
+      "updated_date": "2026-12-23T09:36:34.394Z"
     }
   ],
   "episodes": [
@@ -994,9 +994,9 @@
       "video_url": "https://www.youtube.com/watch?v=qMkBwP-3sro",
       "thumbnail_url": "https://i.imgur.com/yhUPElx.png",
       "duration": "57:52",
-      "description": "El experimento científico definitivo de Aperture Science y Sopa+: ¿qué aguanta más, pasarse Portal 1 o una cachimba?",
+      "description": "A las 2:53 AM, entre papel albal de cocina, gritos de Santi desde la habitación de al lado, hopium de Half-Life 3 y un móvil sin almacenamiento, arranca la carrera definitiva a las 3:30 AM: ¿dura más pasarse Portal 1 o una cachimba de Capo di Capi con pomelo ácido?",
       "created_date": "2026-12-23T09:25:33.479Z",
-      "updated_date": "2026-12-23T09:25:33.479Z"
+      "updated_date": "2026-12-23T09:36:34.463Z"
     }
   ],
   "webapps": [
