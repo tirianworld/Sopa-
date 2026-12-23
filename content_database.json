@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:14:59.878Z",
+  "updated_at": "2026-12-23T19:15:01.997Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -828,7 +828,7 @@
     {
       "duration": "428 s",
       "episode_number": 6,
-      "video_url": "https://youtu.be/aOooWH1mI-Y",
+      "video_url": "/media/aOooWH1mI-Y.mp4",
       "season": 1,
       "description": "",
       "title": "Semiplano del Vapor",
@@ -836,10 +836,11 @@
       "series_id": "6a3e9acb09831d0c6537bdf9",
       "id": "6a3e9cafa98267ef83a5ee28",
       "created_date": "2026-06-26T15:37:19.816000",
-      "updated_date": "2026-11-30T18:52:08.513Z",
+      "updated_date": "2026-12-23T19:15:01.537Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
-      "is_sample": false
+      "is_sample": false,
+      "backup_url": "https://youtu.be/aOooWH1mI-Y"
     },
     {
       "duration": "9.21 min",
