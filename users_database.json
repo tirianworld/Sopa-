@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:48:34.041Z",
+  "updated_at": "2026-12-23T11:48:37.552Z",
   "users": [
     {
       "id": "6a3e4fb985107a263e0a7665",
@@ -45,13 +45,12 @@
             "/shorts",
             "/novedades",
             "/watch/247",
-            "/descargas",
-            "/juegos"
+            "/descargas"
           ]
         }
       ],
-      "profiles_updated_at": "2026-12-23T11:48:31.991Z",
-      "updated_date": "2026-12-23T11:48:31.991Z"
+      "profiles_updated_at": "2026-12-23T11:48:35.855Z",
+      "updated_date": "2026-12-23T11:48:35.855Z"
     },
     {
       "id": "user_2yjkrnmkp",
