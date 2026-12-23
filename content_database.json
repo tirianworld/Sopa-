@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:15:10.426Z",
+  "updated_at": "2026-12-23T19:15:12.705Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -1064,12 +1064,13 @@
       "season_number": 1,
       "episode_number": 1,
       "title": "Que dura mas? Portal 1 o una cachimba",
-      "video_url": "https://www.youtube.com/watch?v=qMkBwP-3sro",
+      "video_url": "/media/qMkBwP-3sro.mp4",
       "thumbnail_url": "https://i.imgur.com/yhUPElx.png",
       "duration": "3473 s",
       "description": "A las 2:53 AM, entre papel albal de cocina, gritos de Santi desde la habitación de al lado, hopium de Half-Life 3 y un móvil sin almacenamiento, arranca la carrera definitiva a las 3:30 AM: ¿dura más pasarse Portal 1 o una cachimba de Capo di Capi con pomelo ácido?",
       "created_date": "2026-12-23T09:25:33.479Z",
-      "updated_date": "2026-12-23T10:38:17.082Z"
+      "updated_date": "2026-12-23T19:15:12.101Z",
+      "backup_url": "https://www.youtube.com/watch?v=qMkBwP-3sro"
     },
     {
       "duration": "559 s",
