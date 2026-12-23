@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:48:54.999Z",
+  "updated_at": "2026-12-23T11:48:58.721Z",
   "id": "user_y2srvc4cu",
   "email": "norastreable@gmail.com",
   "full_name": "Anibal",
@@ -14,11 +14,10 @@
       "color": "from-amber-400 to-orange-500",
       "isKids": false,
       "navbar_items": [
-        "/catalogo",
-        "/novedades"
+        "/catalogo"
       ]
     }
   ],
-  "profiles_updated_at": "2026-12-23T11:48:54.814Z",
-  "updated_date": "2026-12-23T11:48:54.814Z"
+  "profiles_updated_at": "2026-12-23T11:48:58.496Z",
+  "updated_date": "2026-12-23T11:48:58.496Z"
 }
