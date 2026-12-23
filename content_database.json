@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:36:42.559Z",
+  "updated_at": "2026-12-23T10:37:16.025Z",
   "movies": [],
   "series": [
     {
@@ -475,9 +475,9 @@
       ],
       "status": "approved",
       "featured": false,
-      "views": 7,
+      "views": 8,
       "created_date": "2026-12-23T09:25:33.399Z",
-      "updated_date": "2026-12-23T10:36:42.088Z"
+      "updated_date": "2026-12-23T10:37:15.546Z"
     }
   ],
   "episodes": [
