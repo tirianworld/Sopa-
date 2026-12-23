@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:14:55.721Z",
+  "updated_at": "2026-12-23T19:14:57.764Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -731,7 +731,7 @@
       "series_id": "i6e7110nymtvj7fbt",
       "title": "Mondongueros Pesqueros [How to Fish]",
       "description": "",
-      "video_url": "https://youtu.be/vcz2b8DXZug",
+      "video_url": "/media/vcz2b8DXZug.mp4",
       "thumbnail_url": "https://i.imgur.com/hlo7Z62.png",
       "duration": "1418 s",
       "season": 1,
@@ -739,7 +739,8 @@
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com",
       "created_date": "2026-09-10T16:45:37.718Z",
-      "updated_date": "2026-11-15T01:35:02.197Z"
+      "updated_date": "2026-12-23T19:14:57.303Z",
+      "backup_url": "https://youtu.be/vcz2b8DXZug"
     },
     {
       "id": "ufx0alarvmtzo1b1q",
