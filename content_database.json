@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:41:22.397Z",
+  "updated_at": "2026-12-23T10:43:58.491Z",
   "movies": [],
   "series": [
     {
@@ -455,9 +455,9 @@
       "featured": false,
       "exclude_from_featured": true,
       "exclude_from_247": true,
-      "views": 2,
+      "views": 3,
       "created_date": "2026-12-23T09:15:36.440Z",
-      "updated_date": "2026-12-23T09:21:30.906Z"
+      "updated_date": "2026-12-23T10:43:58.006Z"
     },
     {
       "id": "k65lc3alkmxzxgcif",
