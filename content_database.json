@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:14:57.764Z",
+  "updated_at": "2026-12-23T19:14:59.878Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -796,7 +796,7 @@
       "series_id": "6a453c59aab43f0121290bde",
       "title": "dbd clip recopilacion 2026",
       "description": "coñe",
-      "video_url": "https://youtu.be/zinvwePfbvE?is=ukoR5INuS5g5nRw7",
+      "video_url": "/media/zinvwePfbvE.mp4",
       "thumbnail_url": "https://i.imgur.com/bRm3ne8.png",
       "duration": "3605 s",
       "season": 1,
@@ -805,7 +805,8 @@
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com",
       "created_date": "2026-09-19T23:18:29.435Z",
-      "updated_date": "2026-09-20T21:43:16.328Z"
+      "updated_date": "2026-12-23T19:14:59.414Z",
+      "backup_url": "https://youtu.be/zinvwePfbvE?is=ukoR5INuS5g5nRw7"
     },
     {
       "id": "yud6fxr5umua74te5",
