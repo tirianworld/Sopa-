@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:01:08.662Z",
+  "updated_at": "2026-12-23T19:01:10.773Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -958,11 +958,12 @@
       "season_number": 1,
       "episode_number": 1,
       "title": "juegos random (clash royale) -los huesitos y el comienzo-",
-      "video_url": "https://youtu.be/FE65_jLHqr4",
+      "video_url": "/media/FE65_jLHqr4.mp4",
       "thumbnail_url": "https://i.ytimg.com/vi/FE65_jLHqr4/hqdefault.jpg",
       "description": "El origen de todo: Clash Royale, los huesitos y el comienzo de la leyenda mini Zer0_NadA.",
       "created_date": "2026-12-23T09:15:36.544Z",
-      "updated_date": "2026-12-23T09:15:36.544Z"
+      "updated_date": "2026-12-23T19:01:10.310Z",
+      "backup_url": "https://youtu.be/FE65_jLHqr4"
     },
     {
       "id": "a3xg8i7eymxzx3k3h",
