@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:38:50.067Z",
+  "updated_at": "2026-12-23T09:41:38.217Z",
   "movies": [],
   "series": [
     {
@@ -475,9 +475,9 @@
       ],
       "status": "approved",
       "featured": false,
-      "views": 1,
+      "views": 2,
       "created_date": "2026-12-23T09:25:33.399Z",
-      "updated_date": "2026-12-23T09:26:33.775Z"
+      "updated_date": "2026-12-23T09:41:37.753Z"
     },
     {
       "seasons": 10,
