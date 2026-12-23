@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:42:41.447Z",
+  "updated_at": "2026-12-23T17:52:52.740Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -511,31 +511,32 @@
       "excluded_category_ids": []
     },
     {
-      "seasons": 10,
-      "featured": true,
+      "id": "qgwixpgfsmy0fkr0q",
+      "title": "Big Walk",
+      "description": "Una excursión cooperativa a campo abierto donde el objetivo oficial es resolver puzles en equipo, orientarse con mapa y brújula y disfrutar del paisaje... pero la realidad consiste en perderse a los tres minutos, lanzarse objetos sin motivo y acabar hablando a gritos desde dos rocas distintas sin que nadie sepa hacia dónde había que caminar.",
+      "thumbnail_url": "/posters/big-walk.jpg",
+      "horizontal_image_url": "/posters/big-walk-horizontal.jpg",
+      "trailer_url": "https://www.youtube.com/watch?v=uurud02aGX0&sopa_trailer=1&cuts=12p+6,38p+6,64p+7,84p+5",
       "year": "2026",
-      "age_rating": "3",
-      "description": "me cago mucho por el culillo uwu",
-      "title": "Las fantasticas haventuras de mi",
-      "thumbnail_url": "https://cdn.phototourl.com/anon/2026-12-07-a324f22e-8e73-4531-8bef-5b42f4229f77.png",
-      "horizontal_image_url": "https://cdn.phototourl.com/anon/2026-12-07-a324f22e-8e73-4531-8bef-5b42f4229f77.png",
-      "views": 16,
-      "trailer_url": "https://youtu.be/-p_TBe0Re_s?si=zOXnzUi28BfWWd_v",
+      "age_rating": "13",
+      "seasons": 1,
+      "views": 0,
+      "featured": false,
       "status": "approved",
       "tags": [
-        "comediA"
+        "Cooperativo",
+        "Comedia",
+        "Aventura"
       ],
-      "id": "6a47f3c413250115d4a88be5",
-      "created_date": "2026-07-03T17:39:16.340000",
-      "updated_date": "2026-12-14T11:58:26.105Z",
-      "created_by_id": "6a3e4fb985107a263e0a7665",
+      "category_ids": [
+        "new_series",
+        "coop",
+        "chill"
+      ],
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
-      "related_series_ids": [],
-      "category_ids": [],
-      "excluded_category_ids": [
-        "new_series"
-      ]
+      "created_date": "2026-12-23T17:52:51.914Z",
+      "updated_date": "2026-12-23T17:52:51.914Z"
     }
   ],
   "episodes": [
@@ -1057,18 +1058,19 @@
       "is_sample": false
     },
     {
-      "id": "gxe4d2on8mxckfpte",
-      "series_id": "6a47f3c413250115d4a88be5",
-      "title": "mI NACIMIENTO",
-      "description": "EN este video naci yo uwu",
-      "video_url": "https://youtu.be/iayT9SM7RQE?si=fi2gfEDhHDmg015t",
-      "backup_video_url": "https://youtu.be/Nv6IMCm-LCA?si=9l0XWkaO7B7N_lob",
-      "thumbnail_url": "https://youtu.be/Nv6IMCm-LCA?si=9l0XWkaO7B7N_lob",
-      "duration": "13",
+      "id": "xuw9b5hprmy0fkr8c",
+      "series_id": "qgwixpgfsmy0fkr0q",
       "season": 1,
       "episode_number": 1,
-      "created_date": "2026-12-07T01:02:26.930Z",
-      "updated_date": "2026-12-07T01:06:46.280Z"
+      "title": "No Hacemos una Puta Mierda [Big Walk]",
+      "description": "",
+      "video_url": "https://www.youtube.com/watch?v=uurud02aGX0",
+      "thumbnail_url": "https://i.ytimg.com/vi/uurud02aGX0/maxresdefault.jpg",
+      "duration": "",
+      "created_by": "superweb.aym.anibal@gmail.com",
+      "is_sample": false,
+      "created_date": "2026-12-23T17:52:52.188Z",
+      "updated_date": "2026-12-23T17:52:52.188Z"
     }
   ],
   "webapps": [
@@ -1191,6 +1193,39 @@
       "user_id": "user_y2srvc4cu",
       "updated_date": "2026-09-04T15:07:04.494Z",
       "created_date": "2026-09-04T15:07:02.712Z",
+      "created_by_id": "user_y2srvc4cu",
+      "created_by": "norastreable@gmail.com"
+    },
+    {
+      "id": "rating_6a3e9acb09831d0c6537bdf9_1797960782141",
+      "content_id": "6a3e9acb09831d0c6537bdf9",
+      "content_type": "series",
+      "rating": "love",
+      "user_id": "user_y2srvc4cu",
+      "updated_date": "2026-12-22T17:33:02.486Z",
+      "created_date": "2026-12-22T17:33:02.486Z",
+      "created_by_id": "user_y2srvc4cu",
+      "created_by": "norastreable@gmail.com"
+    },
+    {
+      "id": "rating_6a3f97cec50786d4155ac304_1797962655797",
+      "content_id": "6a3f97cec50786d4155ac304",
+      "content_type": "series",
+      "rating": "love",
+      "user_id": "user_y2srvc4cu",
+      "updated_date": "2026-12-22T18:04:15.832Z",
+      "created_date": "2026-12-22T18:04:15.832Z",
+      "created_by_id": "user_y2srvc4cu",
+      "created_by": "norastreable@gmail.com"
+    },
+    {
+      "id": "rating_k65lc3alkmxzxgcif_1798026801750",
+      "content_id": "k65lc3alkmxzxgcif",
+      "content_type": "series",
+      "rating": "like",
+      "user_id": "user_y2srvc4cu",
+      "updated_date": "2026-12-23T11:53:22.693Z",
+      "created_date": "2026-12-23T11:53:22.693Z",
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com"
     }
