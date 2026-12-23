@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:01:23.467Z",
+  "updated_at": "2026-12-23T19:01:25.578Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -7,7 +7,7 @@
       "description": "Una bomba a punto de estallar, un manual lleno de instrucciones complicadas y dos cerebros compartiendo una sola neurona bajo presión. Mientras uno intenta explicar qué cables ve sin confundir el azul con el morado, el otro lee la página equivocada con la tranquilidad de quien tiene todo el tiempo del mundo. Dos tontos, un temporizador implacable y la certeza absoluta de que cortar el cable correcto será pura cuestión de suerte.",
       "thumbnail_url": "https://i.imgur.com/nhi8FrP.png",
       "horizontal_image_url": "https://i.imgur.com/WWvjctZ.png",
-      "video_url": "https://www.youtube.com/watch?v=wC0FAtKKotc",
+      "video_url": "/media/wC0FAtKKotc.mp4",
       "trailer_url": "https://www.youtube.com/watch?v=wC0FAtKKotc&sopa_trailer=1&cuts=186+6,52p+6,79p+7,90p+5",
       "duration": "9 min",
       "year": "2026",
@@ -27,7 +27,8 @@
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
       "created_date": "2026-12-23T13:15:52.122Z",
-      "updated_date": "2026-12-23T13:27:32.567Z"
+      "updated_date": "2026-12-23T19:01:25.113Z",
+      "backup_url": "https://www.youtube.com/watch?v=wC0FAtKKotc"
     }
   ],
   "series": [
