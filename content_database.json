@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:00:51.813Z",
+  "updated_at": "2026-12-23T19:00:53.925Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -694,7 +694,7 @@
     {
       "duration": "492 s",
       "episode_number": 1,
-      "video_url": "https://youtu.be/voionx6nvNU",
+      "video_url": "/media/voionx6nvNU.mp4",
       "season": 1,
       "description": "",
       "title": "¿Que coño es el Consejo Omega?",
@@ -702,10 +702,11 @@
       "series_id": "6a3e50d7e936b779ece0952f",
       "id": "6a3e52270814499381a08086",
       "created_date": "2026-06-26T10:19:19.449000",
-      "updated_date": "2026-09-11T17:52:45.299Z",
+      "updated_date": "2026-12-23T19:00:53.462Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
-      "is_sample": false
+      "is_sample": false,
+      "backup_url": "https://youtu.be/voionx6nvNU"
     },
     {
       "id": "uo0gw19nomtvjfxc6",
