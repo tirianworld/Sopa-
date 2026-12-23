@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:15:01.997Z",
+  "updated_at": "2026-12-23T19:15:04.109Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -879,7 +879,7 @@
     {
       "duration": "8.25 min",
       "episode_number": 3,
-      "video_url": "https://youtu.be/PdWnHPfKOeM",
+      "video_url": "/media/PdWnHPfKOeM.mp4",
       "season": 1,
       "description": "",
       "title": "Plano de la Tierra",
@@ -887,10 +887,11 @@
       "series_id": "6a3e9acb09831d0c6537bdf9",
       "id": "6a3e9bdbebd5a8c79da1ff14",
       "created_date": "2026-06-26T15:33:47.657000",
-      "updated_date": "2026-06-26T15:38:27.715000",
+      "updated_date": "2026-12-23T19:15:03.640Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
-      "is_sample": false
+      "is_sample": false,
+      "backup_url": "https://youtu.be/PdWnHPfKOeM"
     },
     {
       "duration": "12.26 min",
