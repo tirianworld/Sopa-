@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:49:00.444Z",
+  "updated_at": "2026-12-23T11:49:04.096Z",
   "users": [
     {
       "id": "6a3e4fb985107a263e0a7665",
@@ -40,13 +40,11 @@
           "avatar_url": "/api/avatars/image/ykhvhahnumtehoj0c.webp",
           "color": "from-amber-400 to-orange-500",
           "isKids": false,
-          "navbar_items": [
-            "/catalogo"
-          ]
+          "navbar_items": []
         }
       ],
-      "profiles_updated_at": "2026-12-23T11:48:58.496Z",
-      "updated_date": "2026-12-23T11:48:58.496Z"
+      "profiles_updated_at": "2026-12-23T11:49:02.299Z",
+      "updated_date": "2026-12-23T11:49:02.299Z"
     },
     {
       "id": "user_2yjkrnmkp",
