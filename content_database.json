@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:22:04.370Z",
+  "updated_at": "2026-12-24T01:24:32.176Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -154,12 +154,12 @@
       "title": "Test de Autismo",
       "thumbnail_url": "https://i.imgur.com/lvobLM8.png",
       "horizontal_image_url": "https://i.imgur.com/WNSwdUY.png",
-      "views": 66,
+      "views": 65,
       "status": "approved",
       "tags": [],
       "id": "6a4298b36a93b1ad8806d3fd",
       "created_date": "2026-06-29T16:09:23.957000",
-      "updated_date": "2026-12-24T01:22:04.370Z",
+      "updated_date": "2026-12-23T19:20:35.233Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
@@ -208,13 +208,13 @@
       "title": "BURGLIN GNOMES",
       "thumbnail_url": "https://i.imgur.com/IP83SMo.png",
       "horizontal_image_url": "https://i.imgur.com/vo6h8xp.png",
-      "views": 131,
+      "views": 130,
       "trailer_url": "/media/h43bHXcpXeo.mp4",
       "status": "approved",
       "tags": [],
       "id": "6a3f97cec50786d4155ac304",
       "created_date": "2026-06-27T09:28:46.552000",
-      "updated_date": "2026-12-24T01:22:00.724Z",
+      "updated_date": "2026-12-24T01:11:01.781Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
@@ -480,9 +480,9 @@
       ],
       "status": "approved",
       "featured": false,
-      "views": 17,
+      "views": 18,
       "created_date": "2026-12-23T09:25:33.399Z",
-      "updated_date": "2026-12-23T19:15:22.625Z"
+      "updated_date": "2026-12-24T01:24:31.690Z"
     },
     {
       "seasons": 1,
