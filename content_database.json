@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:56:47.296Z",
+  "updated_at": "2026-12-24T01:56:49.014Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -1101,8 +1101,9 @@
       "thumbnail_url": "https://i.ytimg.com/vi/Cxn1BLnEbYo/hqdefault.jpg",
       "description": "Episodio 6 de mini Zer0_NadA.",
       "created_date": "2026-12-23T09:20:51.590Z",
-      "updated_date": "2026-12-23T19:01:18.777Z",
-      "backup_url": "https://youtu.be/Cxn1BLnEbYo"
+      "updated_date": "2026-12-24T01:56:47.795Z",
+      "backup_url": "https://youtu.be/Cxn1BLnEbYo",
+      "skip_intro_second": 16
     },
     {
       "id": "5qjo3lbufmxzxab5i",
