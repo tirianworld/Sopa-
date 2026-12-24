@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:56:11.862Z",
+  "updated_at": "2026-12-24T01:56:13.739Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -814,11 +814,11 @@
       "duration": "1184 s",
       "season": 1,
       "episode_number": 2,
-      "skip_intro_second": 15,
+      "skip_intro_second": 20,
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com",
       "created_date": "2026-09-13T10:25:28.506Z",
-      "updated_date": "2026-12-23T19:20:31.030Z",
+      "updated_date": "2026-12-24T01:56:11.880Z",
       "backup_url": "https://www.youtube.com/watch?v=93P6_kL3U5g&t=1018s"
     },
     {
