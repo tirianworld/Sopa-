@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:56:56.424Z",
+  "updated_at": "2026-12-24T01:56:56.365Z",
   "watchProgress": [
     {
       "id": "ibvxgks5dmtqdgqz1",
@@ -426,12 +426,12 @@
       "series_id": "6a4298b36a93b1ad8806d3fd",
       "user_id": "user_y2srvc4cu",
       "profile_id": "p_1798047589625_3xke",
-      "position": 905,
+      "position": 246,
       "duration": 905,
       "created_by": "norastreable@gmail.com",
       "id": "99ba65ca8bf7844bmy0vmn8u",
       "created_date": "2026-12-24T01:22:14.190Z",
-      "updated_date": "2026-12-24T01:35:57.270Z"
+      "updated_date": "2026-12-24T01:24:58.313Z"
     },
     {
       "id": "8yax1qo0gmy0vss5h",
@@ -448,30 +448,18 @@
       "updated_date": "2026-12-24T01:30:06.416Z"
     },
     {
-      "content_id": "6a4299728bda402e4a058b89",
+      "id": "3nupywc6ymy0wv8ks",
+      "content_id": "6a42ac200cc0e4fc3db3696a",
       "content_type": "series",
-      "series_id": "6a4298b36a93b1ad8806d3fd",
+      "series_id": "6a42abc73d8c27acf84344db",
       "user_id": "user_y2srvc4cu",
-      "profile_id": "p_1798047589625_3xke",
-      "position": 918,
-      "duration": 918,
+      "profile_id": "p_1798056335627_kev8",
+      "position": 17,
+      "duration": 3036,
+      "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com",
-      "id": "e2c47575a3a6ce31my0w4l1c",
-      "created_date": "2026-12-24T01:36:11.136Z",
-      "updated_date": "2026-12-24T01:51:23.842Z"
-    },
-    {
-      "content_id": "qf3iza92pmxyz2i29",
-      "content_type": "series",
-      "series_id": "6a4298b36a93b1ad8806d3fd",
-      "user_id": "user_y2srvc4cu",
-      "profile_id": "p_1798047589625_3xke",
-      "position": 324,
-      "duration": 3472,
-      "created_by": "norastreable@gmail.com",
-      "id": "eb9e485547f0c6b0my0wohwj",
-      "created_date": "2026-12-24T01:51:40.195Z",
-      "updated_date": "2026-12-24T01:56:56.424Z"
+      "created_date": "2026-12-24T01:56:54.700Z",
+      "updated_date": "2026-12-24T01:56:54.700Z"
     }
   ],
   "myList": [
