@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T02:05:26.034Z",
+  "updated_at": "2026-12-24T02:05:25.617Z",
   "watchProgress": [
     {
       "id": "ibvxgks5dmtqdgqz1",
@@ -460,19 +460,6 @@
       "created_by": "norastreable@gmail.com",
       "created_date": "2026-12-24T01:56:54.700Z",
       "updated_date": "2026-12-24T01:57:57.247Z"
-    },
-    {
-      "content_id": "qf3iza92pmxyz2i29",
-      "content_type": "series",
-      "series_id": "6a4298b36a93b1ad8806d3fd",
-      "user_id": "user_y2srvc4cu",
-      "profile_id": "p_1798047589625_3xke",
-      "position": 833,
-      "duration": 3472,
-      "created_by": "norastreable@gmail.com",
-      "id": "7ac58731e1e76cf6my0wwstc",
-      "created_date": "2026-12-24T01:58:07.584Z",
-      "updated_date": "2026-12-24T02:05:26.034Z"
     }
   ],
   "myList": [
@@ -571,6 +558,28 @@
       "created_by": "norastreable@gmail.com",
       "created_date": "2026-09-21T16:43:53.744Z",
       "updated_date": "2026-09-21T16:43:53.744Z"
+    },
+    {
+      "id": "dl_1798077923973_gv61j",
+      "user_id": "user_y2srvc4cu",
+      "content_id": "1lbhsybsdmy0ul1v7",
+      "content_type": "episode",
+      "title": "Papo Gritareas",
+      "thumbnail_url": "https://i.ytimg.com/vi/-fB476OpGwo/maxresdefault.jpg",
+      "video_url": "/media/-fB476OpGwo.mp4",
+      "duration": "16 min",
+      "file_size_mb": 1.2,
+      "quality": "1080p",
+      "downloaded_date": "2026-12-24T02:05:23.973Z",
+      "series_id": "347xjapwtmy0ul1lr",
+      "series_title": "Fortnite",
+      "season": 1,
+      "episode_number": 1,
+      "local_blob_key": "blob_1lbhsybsdmy0ul1v7",
+      "created_by_id": "user_y2srvc4cu",
+      "created_by": "norastreable@gmail.com",
+      "created_date": "2026-12-24T02:05:24.010Z",
+      "updated_date": "2026-12-24T02:05:24.010Z"
     }
   ],
   "webAppCache": []
