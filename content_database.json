@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:42:06.097Z",
+  "updated_at": "2026-12-24T01:42:08.260Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -8,7 +8,7 @@
       "thumbnail_url": "https://i.imgur.com/nhi8FrP.png",
       "horizontal_image_url": "https://i.imgur.com/WWvjctZ.png",
       "video_url": "/media/wC0FAtKKotc.mp4",
-      "trailer_url": "/media/wC0FAtKKotc.mp4?sopa_trailer=1&cuts=186+6,52p+6,79p+7,90p+5",
+      "trailer_url": "/media/wC0FAtKKotc_trailer.mp4",
       "duration": "9 min",
       "year": "2026",
       "age_rating": "16",
@@ -27,7 +27,7 @@
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
       "created_date": "2026-12-23T13:15:52.122Z",
-      "updated_date": "2026-12-24T00:46:46.777Z",
+      "updated_date": "2026-12-24T01:42:07.752Z",
       "backup_url": "https://www.youtube.com/watch?v=wC0FAtKKotc"
     }
   ],
