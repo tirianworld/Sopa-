@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T02:06:04.561Z",
+  "updated_at": "2026-12-24T02:06:34.391Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -481,9 +481,9 @@
       ],
       "status": "approved",
       "featured": false,
-      "views": 22,
+      "views": 23,
       "created_date": "2026-12-23T09:25:33.399Z",
-      "updated_date": "2026-12-24T01:41:16.975Z"
+      "updated_date": "2026-12-24T02:06:33.902Z"
     },
     {
       "seasons": 1,
