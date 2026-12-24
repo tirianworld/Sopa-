@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:37:36.696Z",
+  "updated_at": "2026-12-24T01:38:23.104Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -342,7 +342,7 @@
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com",
       "created_date": "2026-09-10T12:56:48.473Z",
-      "updated_date": "2026-12-24T01:19:33.748Z",
+      "updated_date": "2026-12-24T01:38:22.604Z",
       "featured": false,
       "category_ids": [
         "new_series",
@@ -350,7 +350,7 @@
         "chill"
       ],
       "excluded_category_ids": [],
-      "trailer_url": "/media/sXCKu1hANzQ.mp4?sopa_trailer=1&cuts=16p+6,49p+7,80p+7"
+      "trailer_url": "/media/sXCKu1hANzQ_trailer.mp4"
     },
     {
       "id": "jjeoy7fjqmtznybat",
