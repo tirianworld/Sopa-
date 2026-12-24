@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:33:54.705Z",
+  "updated_at": "2026-12-24T01:33:57.270Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -49,7 +49,7 @@
       ],
       "id": "6a453c59aab43f0121290bde",
       "created_date": "2026-07-01T16:12:09.527000",
-      "updated_date": "2026-12-23T19:15:14.217Z",
+      "updated_date": "2026-12-24T01:33:56.806Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
@@ -63,7 +63,7 @@
         "chill"
       ],
       "excluded_category_ids": [],
-      "trailer_url": "/media/zinvwePfbvE.mp4?sopa_trailer=1&cuts=14p+6,46p+6,74p+7,88p+5"
+      "trailer_url": "/media/zinvwePfbvE_trailer.mp4"
     },
     {
       "seasons": 1,
