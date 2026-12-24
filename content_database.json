@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:47:55.512Z",
+  "updated_at": "2026-12-24T17:47:57.397Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -1327,10 +1327,10 @@
       "id": "rating_347xjapwtmy0ul1lr_1798134475025",
       "content_id": "347xjapwtmy0ul1lr",
       "content_type": "series",
-      "rating": "love",
+      "rating": "like",
       "user_id": "user_y2srvc4cu",
-      "updated_date": "2026-12-24T17:47:55.045Z",
-      "created_date": "2026-12-24T17:47:55.045Z",
+      "updated_date": "2026-12-24T17:47:56.901Z",
+      "created_date": "2026-12-24T17:47:55.025Z",
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com"
     }
