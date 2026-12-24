@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:21:23.275Z",
+  "updated_at": "2026-12-24T00:41:14.285Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -208,13 +208,13 @@
       "title": "BURGLIN GNOMES",
       "thumbnail_url": "https://i.imgur.com/IP83SMo.png",
       "horizontal_image_url": "https://i.imgur.com/vo6h8xp.png",
-      "views": 122,
+      "views": 123,
       "trailer_url": "https://youtu.be/h43bHXcpXeo",
       "status": "approved",
       "tags": [],
       "id": "6a3f97cec50786d4155ac304",
       "created_date": "2026-06-27T09:28:46.552000",
-      "updated_date": "2026-12-23T15:08:58.224Z",
+      "updated_date": "2026-12-24T00:41:13.621Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
@@ -238,13 +238,13 @@
       "title": "Muck",
       "thumbnail_url": "https://i.imgur.com/MlMrIfy.png",
       "horizontal_image_url": "https://i.imgur.com/SrF9yiZ.png",
-      "views": 163,
+      "views": 159,
       "trailer_url": "https://youtu.be/akh3qI_qyEM",
       "status": "approved",
       "tags": [],
       "id": "6a3e7b9f8bd3250673ca6f51",
       "created_date": "2026-06-26T13:16:15.549000",
-      "updated_date": "2026-12-23T20:06:16.735Z",
+      "updated_date": "2026-12-23T16:52:58.177Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
@@ -458,9 +458,9 @@
       "featured": false,
       "exclude_from_featured": true,
       "exclude_from_247": true,
-      "views": 5,
+      "views": 4,
       "created_date": "2026-12-23T09:15:36.440Z",
-      "updated_date": "2026-12-23T22:21:23.275Z",
+      "updated_date": "2026-12-23T19:01:35.705Z",
       "exclude_from_recommendations": true
     },
     {
@@ -480,9 +480,9 @@
       ],
       "status": "approved",
       "featured": false,
-      "views": 19,
+      "views": 17,
       "created_date": "2026-12-23T09:25:33.399Z",
-      "updated_date": "2026-12-23T22:20:00.956Z"
+      "updated_date": "2026-12-23T19:15:22.625Z"
     },
     {
       "seasons": 1,
@@ -521,7 +521,7 @@
       "year": "2026",
       "age_rating": "13",
       "seasons": 1,
-      "views": 4,
+      "views": 2,
       "featured": false,
       "status": "approved",
       "tags": [
@@ -537,7 +537,7 @@
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
       "created_date": "2026-12-23T17:52:51.914Z",
-      "updated_date": "2026-12-23T22:19:27.040Z"
+      "updated_date": "2026-12-23T19:01:37.826Z"
     }
   ],
   "episodes": [
@@ -1189,9 +1189,9 @@
       ],
       "status": "approved",
       "featured": true,
-      "views": 7,
+      "views": 6,
       "created_date": "2026-11-29T00:00:00.000Z",
-      "updated_date": "2026-12-23T21:03:35.533Z",
+      "updated_date": "2026-12-17T07:07:04.789Z",
       "is_sample": false
     },
     {
