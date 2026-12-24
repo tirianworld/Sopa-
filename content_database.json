@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T04:17:34.236Z",
+  "updated_at": "2026-12-24T11:06:40.302Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -42,7 +42,7 @@
       "title": "Dead By Deadlight",
       "thumbnail_url": "https://i.imgur.com/FNfHt4L.png",
       "horizontal_image_url": "https://i.imgur.com/Zq4fSIA.png",
-      "views": 24,
+      "views": 25,
       "status": "approved",
       "tags": [
         "Terror",
@@ -50,7 +50,7 @@
       ],
       "id": "6a453c59aab43f0121290bde",
       "created_date": "2026-07-01T16:12:09.527000",
-      "updated_date": "2026-12-24T01:33:56.806Z",
+      "updated_date": "2026-12-24T11:06:39.845Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
@@ -1322,6 +1322,7 @@
       "is_sample": false
     }
   ],
+  "shorts": [],
   "contentRatings": [
     {
       "id": "rating_6a3e7b9f8bd3250673ca6f51_1788534422712",
@@ -1331,6 +1332,39 @@
       "user_id": "user_y2srvc4cu",
       "updated_date": "2026-09-04T15:07:04.494Z",
       "created_date": "2026-09-04T15:07:02.712Z",
+      "created_by_id": "user_y2srvc4cu",
+      "created_by": "norastreable@gmail.com"
+    },
+    {
+      "id": "rating_6a3e9acb09831d0c6537bdf9_1797960782141",
+      "content_id": "6a3e9acb09831d0c6537bdf9",
+      "content_type": "series",
+      "rating": "love",
+      "user_id": "user_y2srvc4cu",
+      "updated_date": "2026-12-22T17:33:02.486Z",
+      "created_date": "2026-12-22T17:33:02.486Z",
+      "created_by_id": "user_y2srvc4cu",
+      "created_by": "norastreable@gmail.com"
+    },
+    {
+      "id": "rating_6a3f97cec50786d4155ac304_1797962655797",
+      "content_id": "6a3f97cec50786d4155ac304",
+      "content_type": "series",
+      "rating": "love",
+      "user_id": "user_y2srvc4cu",
+      "updated_date": "2026-12-22T18:04:15.832Z",
+      "created_date": "2026-12-22T18:04:15.832Z",
+      "created_by_id": "user_y2srvc4cu",
+      "created_by": "norastreable@gmail.com"
+    },
+    {
+      "id": "rating_k65lc3alkmxzxgcif_1798026801750",
+      "content_id": "k65lc3alkmxzxgcif",
+      "content_type": "series",
+      "rating": "like",
+      "user_id": "user_y2srvc4cu",
+      "updated_date": "2026-12-23T11:53:22.693Z",
+      "created_date": "2026-12-23T11:53:22.693Z",
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com"
     }
