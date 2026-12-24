@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T12:17:40.826Z",
+  "updated_at": "2026-12-24T12:17:51.564Z",
   "watchProgress": [
     {
       "id": "ibvxgks5dmtqdgqz1",
@@ -490,28 +490,18 @@
       "updated_date": "2026-12-24T11:40:35.230Z"
     },
     {
-      "content_id": "fwl9aagg8mxzx3jz4",
-      "content_type": "series",
-      "series_id": "f9mfkt0l4mxzx3jw8",
-      "user_id": "6a3e4fb985107a263e0a7665",
-      "position": 13,
-      "duration": 2013,
-      "created_by": "superweb.aym.anibal@gmail.com",
-      "id": "bce745d1efba98f4my1iz0b1",
-      "created_date": "2026-12-24T12:15:42.157Z",
-      "updated_date": "2026-12-24T12:15:52.287Z"
-    },
-    {
+      "id": "qav5edaq0my1j1px5",
       "content_id": "1lbhsybsdmy0ul1v7",
       "content_type": "series",
       "series_id": "347xjapwtmy0ul1lr",
-      "user_id": "user_pefhfdoe0",
-      "position": 127,
-      "duration": 983,
-      "created_by": "etesech@g",
-      "id": "451a64a504302169my1j1ix3",
-      "created_date": "2026-12-24T12:17:39.591Z",
-      "updated_date": "2026-12-24T12:17:40.826Z"
+      "user_id": "user_y2srvc4cu",
+      "profile_id": "p_1798056335627_kev8",
+      "position": 1,
+      "duration": 1,
+      "created_by_id": "user_y2srvc4cu",
+      "created_by": "norastreable@gmail.com",
+      "created_date": "2026-12-24T12:17:48.665Z",
+      "updated_date": "2026-12-24T12:17:49.995Z"
     }
   ],
   "myList": [
