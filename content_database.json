@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:56:37.711Z",
+  "updated_at": "2026-12-24T01:56:39.826Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -1041,8 +1041,9 @@
       "thumbnail_url": "https://i.ytimg.com/vi/KbAEPqP4c3A/hqdefault.jpg",
       "description": "Sables láser, blásters y una carnicería metálica en una galaxia muy, muy lejana.",
       "created_date": "2026-12-23T09:15:36.701Z",
-      "updated_date": "2026-12-23T19:01:12.430Z",
-      "backup_url": "https://youtu.be/KbAEPqP4c3A"
+      "updated_date": "2026-12-24T01:56:39.357Z",
+      "backup_url": "https://youtu.be/KbAEPqP4c3A",
+      "skip_intro_second": 78
     },
     {
       "id": "tk60pa0rqmxzx3k5t",
