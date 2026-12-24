@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:41:33.390Z",
+  "updated_at": "2026-12-24T01:41:50.906Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -517,7 +517,7 @@
       "description": "Una excursión cooperativa a campo abierto donde el objetivo oficial es resolver puzles en equipo, orientarse con mapa y brújula y disfrutar del paisaje... pero la realidad consiste en perderse a los tres minutos, lanzarse objetos sin motivo y acabar hablando a gritos desde dos rocas distintas sin que nadie sepa hacia dónde había que caminar.",
       "thumbnail_url": "/posters/big-walk.jpg",
       "horizontal_image_url": "/posters/big-walk-horizontal.jpg",
-      "trailer_url": "/media/uurud02aGX0.mp4?sopa_trailer=1&cuts=12p+6,38p+6,64p+7,84p+5",
+      "trailer_url": "/media/uurud02aGX0_trailer.mp4",
       "year": "2026",
       "age_rating": "13",
       "seasons": 1,
@@ -537,7 +537,7 @@
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
       "created_date": "2026-12-23T17:52:51.914Z",
-      "updated_date": "2026-12-23T19:01:37.826Z"
+      "updated_date": "2026-12-24T01:41:50.405Z"
     },
     {
       "id": "347xjapwtmy0ul1lr",
