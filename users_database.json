@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:27:28.286Z",
+  "updated_at": "2026-12-24T13:27:33.691Z",
   "users": [
     {
       "id": "6a3e4fb985107a263e0a7665",
@@ -34,13 +34,6 @@
       "password": "scrypt$c1df3b7c2e98f46b49951812bbce964f$ab6ca77dedafd26fe316bf81d32ec01673311b473cc9823ac2854f584783df7ddb97dc7a63bd10692059be746dd7e6230bf9ed76c43a6b3da5503736e6d10ef2",
       "profiles": [
         {
-          "id": "p_1798056335627_kev8",
-          "name": "Semen",
-          "avatar": "S",
-          "color": "from-[#00D4FF] to-[#9D00FF]",
-          "isKids": false
-        },
-        {
           "id": "p_1798118845880_rca2",
           "name": "Aníbal",
           "avatar": "",
@@ -49,8 +42,8 @@
           "isKids": false
         }
       ],
-      "profiles_updated_at": "2026-12-24T13:27:26.120Z",
-      "updated_date": "2026-12-24T13:27:26.120Z"
+      "profiles_updated_at": "2026-12-24T13:27:31.871Z",
+      "updated_date": "2026-12-24T13:27:31.871Z"
     },
     {
       "id": "user_2yjkrnmkp",
