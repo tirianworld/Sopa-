@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:41:50.906Z",
+  "updated_at": "2026-12-24T01:42:06.097Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -545,7 +545,7 @@
       "description": "Caos absoluto, tormenta morada, escuadrones imposibles y victorias magistrales (o gritos épicos) en las partidas de Fortnite de Sopa+.",
       "thumbnail_url": "/posters/fortnite.jpg",
       "horizontal_image_url": "/posters/fortnite-horizontal.jpg",
-      "trailer_url": "/media/-fB476OpGwo.mp4?sopa_trailer=1&cuts=12p+6,38p+6,64p+6,82p+6",
+      "trailer_url": "/media/-fB476OpGwo_trailer.mp4",
       "genre": "Acción / Comedia",
       "release_year": 2026,
       "age_rating": "13",
@@ -554,7 +554,7 @@
       "status": "approved",
       "rating": 4.9,
       "created_date": "2026-12-24T00:52:59.871Z",
-      "updated_date": "2026-12-24T01:33:54.225Z",
+      "updated_date": "2026-12-24T01:42:05.617Z",
       "year": "2026",
       "seasons": 1,
       "views": 6,
