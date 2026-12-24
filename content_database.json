@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:34:41.352Z",
+  "updated_at": "2026-12-24T01:35:23.906Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -159,7 +159,7 @@
       "tags": [],
       "id": "6a4298b36a93b1ad8806d3fd",
       "created_date": "2026-06-29T16:09:23.957000",
-      "updated_date": "2026-12-23T19:20:35.233Z",
+      "updated_date": "2026-12-24T01:35:23.410Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
@@ -171,7 +171,7 @@
       ],
       "excluded_category_ids": [],
       "exclude_from_247": false,
-      "trailer_url": "/media/yUuGLDxzfoc.mp4?sopa_trailer=1&cuts=18p+7,48p+7,77p+7"
+      "trailer_url": "/media/yUuGLDxzfoc_trailer.mp4"
     },
     {
       "seasons": 1,
