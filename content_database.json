@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:24:32.176Z",
+  "updated_at": "2026-12-24T01:24:35.338Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -480,9 +480,9 @@
       ],
       "status": "approved",
       "featured": false,
-      "views": 18,
+      "views": 19,
       "created_date": "2026-12-23T09:25:33.399Z",
-      "updated_date": "2026-12-24T01:24:31.690Z"
+      "updated_date": "2026-12-24T01:24:34.824Z"
     },
     {
       "seasons": 1,
@@ -548,13 +548,28 @@
       "trailer_url": "/media/-fB476OpGwo.mp4?sopa_trailer=1&cuts=12p+6,38p+6,64p+6,82p+6",
       "genre": "Acción / Comedia",
       "release_year": 2026,
-      "age_rating": "+12",
+      "age_rating": "13",
       "seasons_count": 1,
       "is_featured": true,
       "status": "approved",
       "rating": 4.9,
       "created_date": "2026-12-24T00:52:59.871Z",
-      "updated_date": "2026-12-24T00:52:59.871Z"
+      "updated_date": "2026-12-24T01:24:34.309Z",
+      "year": "2026",
+      "seasons": 1,
+      "views": 5,
+      "featured": true,
+      "tags": [
+        "Acción",
+        "Comedia",
+        "Multijugador"
+      ],
+      "category_ids": [
+        "new_series",
+        "coop"
+      ],
+      "created_by": "superweb.aym.anibal@gmail.com",
+      "is_sample": false
     }
   ],
   "episodes": [
@@ -1138,7 +1153,9 @@
       "thumbnail_url": "https://i.ytimg.com/vi/-fB476OpGwo/maxresdefault.jpg",
       "status": "approved",
       "created_date": "2026-12-24T00:53:00.211Z",
-      "updated_date": "2026-12-24T00:53:00.211Z"
+      "updated_date": "2026-12-24T01:24:34.543Z",
+      "season": 1,
+      "duration": "16 min"
     }
   ],
   "webapps": [
