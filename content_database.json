@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:50:30.034Z",
+  "updated_at": "2026-12-24T15:51:53.343Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -1292,9 +1292,9 @@
       ],
       "status": "approved",
       "featured": true,
-      "views": 6,
+      "views": 7,
       "created_date": "2026-11-29T00:00:00.000Z",
-      "updated_date": "2026-12-17T07:07:04.789Z",
+      "updated_date": "2026-12-24T15:51:52.767Z",
       "is_sample": false
     },
     {
