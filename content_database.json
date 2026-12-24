@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:56:59.409Z",
+  "updated_at": "2026-12-24T01:57:00.900Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -1184,9 +1184,10 @@
       "thumbnail_url": "https://i.ytimg.com/vi/-fB476OpGwo/maxresdefault.jpg",
       "status": "approved",
       "created_date": "2026-12-24T00:53:00.211Z",
-      "updated_date": "2026-12-24T01:24:34.543Z",
+      "updated_date": "2026-12-24T01:56:58.359Z",
       "season": 1,
-      "duration": "16 min"
+      "duration": "16 min",
+      "skip_intro_second": 0
     }
   ],
   "webapps": [
