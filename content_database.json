@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T12:18:13.941Z",
+  "updated_at": "2026-12-24T12:18:19.548Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -555,10 +555,10 @@
       "status": "approved",
       "rating": 4.9,
       "created_date": "2026-12-24T00:52:59.871Z",
-      "updated_date": "2026-12-24T12:18:13.478Z",
+      "updated_date": "2026-12-24T12:18:18.950Z",
       "year": "2026",
       "seasons": 1,
-      "views": 15,
+      "views": 16,
       "featured": true,
       "tags": [
         "Acción",
