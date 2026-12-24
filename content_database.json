@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:56:49.014Z",
+  "updated_at": "2026-12-24T01:56:50.492Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -1116,8 +1116,9 @@
       "thumbnail_url": "https://i.ytimg.com/vi/-qZXFs667wM/hqdefault.jpg",
       "description": "Episodio 7 de mini Zer0_NadA.",
       "created_date": "2026-12-23T09:20:51.702Z",
-      "updated_date": "2026-12-23T19:20:33.125Z",
-      "backup_url": "https://youtu.be/-qZXFs667wM"
+      "updated_date": "2026-12-24T01:56:49.898Z",
+      "backup_url": "https://youtu.be/-qZXFs667wM",
+      "skip_intro_second": 32
     },
     {
       "id": "or1yp4zbsmxzxgckn",
