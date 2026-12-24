@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:56:33.513Z",
+  "updated_at": "2026-12-24T01:56:35.616Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -126,13 +126,13 @@
       "title": "Balatro",
       "thumbnail_url": "https://i.imgur.com/W3pUf8R.png",
       "horizontal_image_url": "https://i.imgur.com/Tnnii1s.png",
-      "views": 25,
+      "views": 26,
       "trailer_url": "/media/FHVCgANukAo_trailer.mp4",
       "status": "approved",
       "tags": [],
       "id": "6a42abc73d8c27acf84344db",
       "created_date": "2026-06-29T17:30:47.323000",
-      "updated_date": "2026-12-24T01:34:40.840Z",
+      "updated_date": "2026-12-24T01:56:34.707Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
@@ -1011,8 +1011,9 @@
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com",
       "created_date": "2026-12-22T17:23:00.465Z",
-      "updated_date": "2026-12-23T19:15:07.846Z",
-      "backup_url": "https://www.youtube.com/watch?v=qMkBwP-3sro"
+      "updated_date": "2026-12-24T01:56:35.142Z",
+      "backup_url": "https://www.youtube.com/watch?v=qMkBwP-3sro",
+      "skip_intro_second": 16
     },
     {
       "id": "fwl9aagg8mxzx3jz4",
