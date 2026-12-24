@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:56:22.887Z",
+  "updated_at": "2026-12-24T01:56:26.547Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -919,11 +919,12 @@
       "series_id": "6a3e9acb09831d0c6537bdf9",
       "id": "6a3e9c0e8d80654867e61b4e",
       "created_date": "2026-06-26T15:34:38.426000",
-      "updated_date": "2026-12-23T19:01:03.990Z",
+      "updated_date": "2026-12-24T01:56:24.545Z",
       "created_by_id": "6a3e4fb985107a263e0a7665",
       "created_by": "superweb.aym.anibal@gmail.com",
       "is_sample": false,
-      "backup_url": "https://youtu.be/ZTHgGdLNsuE"
+      "backup_url": "https://youtu.be/ZTHgGdLNsuE",
+      "skip_intro_second": 16
     },
     {
       "duration": "8.25 min",
