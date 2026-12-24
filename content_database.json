@@ -1,5 +1,4 @@
 {
-  "updated_at": "2026-12-24T15:31:41.763Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -1320,53 +1319,94 @@
       "created_date": "2026-12-22T16:29:45.872Z",
       "updated_date": "2026-12-24T15:31:41.278Z",
       "is_sample": false
+    },
+    {
+      "id": "rumpus_quiplash_tv",
+      "title": "Quiplash (Rumpus Party)",
+      "description": "Juego party para TV y móviles: responde frases absurdas desde tu teléfono y vota la más graciosa en pantalla grande. (2+ jugadores)",
+      "thumbnail_url": "/posters/rumpus-quiplash.svg",
+      "horizontal_image_url": "/posters/rumpus-quiplash.svg",
+      "web_url": "internal://rumpus/quiplash",
+      "year": "2026",
+      "age_rating": "+13",
+      "tags": [
+        "Juego",
+        "Party",
+        "Multijugador",
+        "TV",
+        "Rumpus"
+      ],
+      "status": "approved",
+      "views": 42,
+      "featured": true,
+      "created_date": "2026-12-24T15:46:22.071Z"
+    },
+    {
+      "id": "rumpus_trivia_tv",
+      "title": "Trivia Blast (Rumpus Party)",
+      "description": "Trivial multijugador en TV con mandos en el móvil: responde rápido para sumar más puntos en cada ronda. (2+ jugadores)",
+      "thumbnail_url": "/posters/rumpus-trivia.svg",
+      "horizontal_image_url": "/posters/rumpus-trivia.svg",
+      "web_url": "internal://rumpus/trivia",
+      "year": "2026",
+      "age_rating": "+7",
+      "tags": [
+        "Juego",
+        "Quiz",
+        "Party",
+        "Multijugador",
+        "TV",
+        "Rumpus"
+      ],
+      "status": "approved",
+      "views": 38,
+      "featured": false,
+      "created_date": "2026-12-24T15:46:22.071Z"
+    },
+    {
+      "id": "rumpus_fibbage_tv",
+      "title": "Fibbage (Rumpus Party)",
+      "description": "Inventa una mentira creíble para un dato curioso real y engaña a tus amigos en la tele mientras buscas la verdad. (2+ jugadores)",
+      "thumbnail_url": "/posters/rumpus-fibbage.svg",
+      "horizontal_image_url": "/posters/rumpus-fibbage.svg",
+      "web_url": "internal://rumpus/fibbage",
+      "year": "2026",
+      "age_rating": "+13",
+      "tags": [
+        "Juego",
+        "Party",
+        "Multijugador",
+        "TV",
+        "Rumpus"
+      ],
+      "status": "approved",
+      "views": 35,
+      "featured": false,
+      "created_date": "2026-12-24T15:46:22.071Z"
+    },
+    {
+      "id": "rumpus_cah_tv",
+      "title": "Cards Against Humanity (Rumpus)",
+      "description": "El clásico juego de cartas irreverente adaptado a TV + móviles: el Zar de cada ronda elige la combinación ganadora. (3+ jugadores)",
+      "thumbnail_url": "/posters/rumpus-cah.svg",
+      "horizontal_image_url": "/posters/rumpus-cah.svg",
+      "web_url": "internal://rumpus/cah",
+      "year": "2026",
+      "age_rating": "+16",
+      "tags": [
+        "Juego",
+        "Party",
+        "Cartas",
+        "Multijugador",
+        "TV",
+        "Rumpus"
+      ],
+      "status": "approved",
+      "views": 40,
+      "featured": false,
+      "created_date": "2026-12-24T15:46:22.071Z"
     }
   ],
   "shorts": [],
-  "contentRatings": [
-    {
-      "id": "rating_6a3e7b9f8bd3250673ca6f51_1788534422712",
-      "content_id": "6a3e7b9f8bd3250673ca6f51",
-      "content_type": "series",
-      "rating": "love",
-      "user_id": "user_y2srvc4cu",
-      "updated_date": "2026-09-04T15:07:04.494Z",
-      "created_date": "2026-09-04T15:07:02.712Z",
-      "created_by_id": "user_y2srvc4cu",
-      "created_by": "norastreable@gmail.com"
-    },
-    {
-      "id": "rating_6a3e9acb09831d0c6537bdf9_1797960782141",
-      "content_id": "6a3e9acb09831d0c6537bdf9",
-      "content_type": "series",
-      "rating": "love",
-      "user_id": "user_y2srvc4cu",
-      "updated_date": "2026-12-22T17:33:02.486Z",
-      "created_date": "2026-12-22T17:33:02.486Z",
-      "created_by_id": "user_y2srvc4cu",
-      "created_by": "norastreable@gmail.com"
-    },
-    {
-      "id": "rating_6a3f97cec50786d4155ac304_1797962655797",
-      "content_id": "6a3f97cec50786d4155ac304",
-      "content_type": "series",
-      "rating": "love",
-      "user_id": "user_y2srvc4cu",
-      "updated_date": "2026-12-22T18:04:15.832Z",
-      "created_date": "2026-12-22T18:04:15.832Z",
-      "created_by_id": "user_y2srvc4cu",
-      "created_by": "norastreable@gmail.com"
-    },
-    {
-      "id": "rating_k65lc3alkmxzxgcif_1798026801750",
-      "content_id": "k65lc3alkmxzxgcif",
-      "content_type": "series",
-      "rating": "like",
-      "user_id": "user_y2srvc4cu",
-      "updated_date": "2026-12-23T11:53:22.693Z",
-      "created_date": "2026-12-23T11:53:22.693Z",
-      "created_by_id": "user_y2srvc4cu",
-      "created_by": "norastreable@gmail.com"
-    }
-  ]
+  "updated_at": "2026-12-24T15:46:51.412Z"
 }
