@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:40:58.508Z",
+  "updated_at": "2026-12-24T01:41:17.478Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -469,7 +469,7 @@
       "description": "Son las 2:53 de la mañana, mañana no se trabaja y, en lugar de dormir como una persona normal, la decisión lógica es preparar una cachimba sabor \"Coca-Cola con pomelo\" usando papel albal de cocina doblado en cuatro mientras Santi grita en la habitación de al lado tras comerse un spoiler de Doomsday. A las 3:30 arranca el experimento científico definitivo: ¿se acaba antes la shisha o un speedrun cagado de Portal 1?\n\nEntre atascos en las cámaras, el móvil quedándose sin espacio para grabar la cachimba, monólogos desesperados de hopium por Half-Life 3 y la profecía autocumplida de que \"esto acabará en Sopa+ sin mi permiso y con una portada hecha con IA por el grandioso Zer0 NadA\", esta serie demuestra a las 4:22 de la madrugada que la ciencia avanza mejor entre caladas y conversaciones que nadie está escuchando.",
       "thumbnail_url": "/posters/portal-sopa.jpg",
       "horizontal_image_url": "/posters/portal-sopa-horizontal.jpg",
-      "trailer_url": "/media/qMkBwP-3sro.mp4?sopa_trailer=1&cuts=15p+6,48p+7,78p+7",
+      "trailer_url": "/media/qMkBwP-3sro_trailer.mp4",
       "seasons": 1,
       "year": "2026",
       "age_rating": "13",
@@ -482,7 +482,7 @@
       "featured": false,
       "views": 22,
       "created_date": "2026-12-23T09:25:33.399Z",
-      "updated_date": "2026-12-24T01:30:28.403Z"
+      "updated_date": "2026-12-24T01:41:16.975Z"
     },
     {
       "seasons": 1,
