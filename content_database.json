@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:40:47.352Z",
+  "updated_at": "2026-12-24T01:40:58.508Z",
   "movies": [
     {
       "id": "oguwnnsswmy05oj3u",
@@ -445,7 +445,7 @@
       "description": "Antes de cruzar planos del Multiverso o morir de formas imposibles en Muck, existía una reliquia histórica del canal: la era mini de Zer0_NadA. Desde partidas caóticas de Clash Royale con \"los huesitos\", carnicerías metálicas en Star Wars Battlefront II y líos descomunales en GTA, hasta un doble especial de Halloween pillando en CubeCraft. Cinco joyas vintage que demuestran que el caos ya venía de serie.",
       "thumbnail_url": "https://i.ytimg.com/vi/FE65_jLHqr4/hqdefault.jpg",
       "horizontal_image_url": "https://i.ytimg.com/vi/FE65_jLHqr4/hqdefault.jpg",
-      "trailer_url": "/media/FE65_jLHqr4.mp4?sopa_trailer=1&cuts=14p+6,46p+6,76p+7",
+      "trailer_url": "/media/FE65_jLHqr4_trailer.mp4",
       "seasons": 1,
       "year": "2026",
       "age_rating": "13",
@@ -460,7 +460,7 @@
       "exclude_from_247": true,
       "views": 4,
       "created_date": "2026-12-23T09:15:36.440Z",
-      "updated_date": "2026-12-23T19:01:35.705Z",
+      "updated_date": "2026-12-24T01:40:57.990Z",
       "exclude_from_recommendations": true
     },
     {
