@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:53:34.520Z",
+  "updated_at": "2026-12-26T16:55:00.691Z",
   "books": [
     {
       "id": "book_cyberpunk_chronicle",
@@ -1326,6 +1326,64 @@
           "page_number": 20,
           "title": "Página 20",
           "image_url": "/books/theseus/page-20.jpg"
+        }
+      ]
+    },
+    {
+      "id": "book_sopa_vem_2026",
+      "title": "SOPA — VEM (Balanceo y Estadísticas)",
+      "author": "Sopa+ · Diseño",
+      "description": "Documento VEM de SOPA, un juego de peleas multijugador local estilo Smash Bros: personajes (Pepe Loux, Magordito, Chispo Deez, Edacorn, Raxxar), objetos y fórmulas de balanceo.",
+      "cover_url": "/books/sopa-vem/page-1.jpg",
+      "category": "GDD / Diseño",
+      "total_pages": 7,
+      "tags": [
+        "SOPA",
+        "VEM",
+        "Balanceo",
+        "GDD",
+        "Peleas"
+      ],
+      "likes": 0,
+      "views": 0,
+      "status": "approved",
+      "is_sample": false,
+      "created_date": "2026-12-26T17:54:00.000Z",
+      "pages": [
+        {
+          "page_number": 1,
+          "title": "Portada",
+          "image_url": "/books/sopa-vem/page-1.jpg"
+        },
+        {
+          "page_number": 2,
+          "title": "Página 2",
+          "image_url": "/books/sopa-vem/page-2.jpg"
+        },
+        {
+          "page_number": 3,
+          "title": "Página 3",
+          "image_url": "/books/sopa-vem/page-3.jpg"
+        },
+        {
+          "page_number": 4,
+          "title": "Página 4",
+          "image_url": "/books/sopa-vem/page-4.jpg"
+        },
+        {
+          "page_number": 5,
+          "title": "Página 5",
+          "image_url": "/books/sopa-vem/page-5.jpg"
+        },
+        {
+          "page_number": 6,
+          "title": "Página 6",
+          "image_url": "/books/sopa-vem/page-6.jpg"
+        },
+        {
+          "page_number": 7,
+          "title": "Página 7",
+          "image_url": "/books/sopa-vem/page-7.jpg"
         }
       ]
     }
