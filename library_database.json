@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:50:54.482Z",
+  "updated_at": "2026-12-26T16:40:05.234Z",
   "books": [
     {
       "id": "book_cyberpunk_chronicle",
@@ -254,6 +254,53 @@
           "title": "Próxima Edición & Suscripción VIP",
           "image_url": "https://images.unsplash.com/photo-1574267432553-4b4628081c31?w=1000&auto=format&fit=crop&q=85",
           "text_content": "Sintoniza el canal SOPA 24/7 y no te pierdas el festival anual de cortometrajes. ¡Gracias por leer SOPA Premiere!"
+        }
+      ]
+    },
+    {
+      "id": "book_kaliria_quests_2026",
+      "title": "Guía para las quests de Kaliria",
+      "author": "Kaliria · Ft. Geometry Dash",
+      "description": "Guía visual para gente con TDAH con la leyenda de dificultades de Geometry Dash, el mapa de zonas de Kaliria y todas las misiones activas y completadas.",
+      "cover_url": "/books/kaliria-quests/page-1.jpg",
+      "category": "Guía / Rol",
+      "total_pages": 5,
+      "tags": [
+        "Kaliria",
+        "Rol",
+        "Guía",
+        "Quests"
+      ],
+      "likes": 0,
+      "views": 0,
+      "status": "approved",
+      "is_sample": false,
+      "created_date": "2026-12-26T17:38:00.000Z",
+      "pages": [
+        {
+          "page_number": 1,
+          "title": "Portada: Guía para las quests de Kaliria",
+          "image_url": "/books/kaliria-quests/page-1.jpg"
+        },
+        {
+          "page_number": 2,
+          "title": "Leyenda de dificultades (Ft. Geometry Dash)",
+          "image_url": "/books/kaliria-quests/page-2.jpg"
+        },
+        {
+          "page_number": 3,
+          "title": "Mapa de dificultad de zonas de Kaliria",
+          "image_url": "/books/kaliria-quests/page-3.jpg"
+        },
+        {
+          "page_number": 4,
+          "title": "Listado de misiones iniciadas",
+          "image_url": "/books/kaliria-quests/page-4.jpg"
+        },
+        {
+          "page_number": 5,
+          "title": "Continuación y explicación de misiones",
+          "image_url": "/books/kaliria-quests/page-5.jpg"
         }
       ]
     }
