@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:59:39.535Z",
+  "updated_at": "2026-12-26T16:59:42.938Z",
   "books": [
     {
       "id": "book_cyberpunk_chronicle",
@@ -1417,13 +1417,13 @@
       "id": "prog_user_y2srvc4cu_book_nameless_king_gdd_2026",
       "user_id": "user_y2srvc4cu",
       "book_id": "book_nameless_king_gdd_2026",
-      "current_page": 4,
-      "last_read_date": "2026-12-26T16:59:38.980Z",
+      "current_page": 6,
+      "last_read_date": "2026-12-26T16:59:42.444Z",
       "bookmarks": [],
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com",
       "created_date": "2026-12-26T16:59:36.258Z",
-      "updated_date": "2026-12-26T16:59:39.065Z"
+      "updated_date": "2026-12-26T16:59:42.483Z"
     }
   ]
 }
