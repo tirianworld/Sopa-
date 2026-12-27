@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:58:27.031Z",
+  "updated_at": "2026-12-27T19:58:44.747Z",
   "books": [
     {
       "id": "book_cyberpunk_chronicle",
@@ -1500,6 +1500,17 @@
       "created_by": "superweb.aym.anibal@gmail.com",
       "created_date": "2026-12-27T19:58:18.000Z",
       "updated_date": "2026-12-27T19:58:18.000Z"
+    },
+    {
+      "id": "prog_6a3e4fb985107a263e0a7665_book_exploradios_gdd_2026",
+      "user_id": "6a3e4fb985107a263e0a7665",
+      "book_id": "book_exploradios_gdd_2026",
+      "current_page": 2,
+      "last_read_date": "2026-12-27T19:58:42.367Z",
+      "bookmarks": [],
+      "created_by": "superweb.aym.anibal@gmail.com",
+      "created_date": "2026-12-27T19:58:44.747Z",
+      "updated_date": "2026-12-27T19:58:44.747Z"
     }
   ]
 }
