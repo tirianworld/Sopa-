@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:06:30.177Z",
+  "updated_at": "2026-12-27T13:11:42.491Z",
   "books": [
     {
       "id": "book_cyberpunk_chronicle",
@@ -1384,6 +1384,34 @@
           "page_number": 7,
           "title": "Página 7",
           "image_url": "/books/sopa-vem/page-7.jpg"
+        }
+      ]
+    },
+    {
+      "id": "book_el_retorno_elyndor_2026",
+      "title": "El Retorno de Elyndor",
+      "author": "Sopa+ · Aventura Interactiva",
+      "description": "Libro interactivo de fantasía épica con 357 escenas y decisiones que moldean tu camino por el mundo de Elyndor.",
+      "cover_url": "/books/interactive/el-retorno-de-elyndor-cover.jpg",
+      "category": "Libro Interactivo",
+      "total_pages": 357,
+      "interactive_url": "/books/interactive/el-retorno-de-elyndor.html",
+      "tags": [
+        "Interactivo",
+        "Fantasía",
+        "Elige tu aventura",
+        "Elyndor"
+      ],
+      "likes": 0,
+      "views": 0,
+      "status": "approved",
+      "is_sample": false,
+      "created_date": "2026-12-27T14:10:00.000Z",
+      "pages": [
+        {
+          "page_number": 1,
+          "title": "Portada",
+          "image_url": "/books/interactive/el-retorno-de-elyndor-cover.jpg"
         }
       ]
     }
