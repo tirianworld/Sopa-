@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T20:04:51.238Z",
+  "updated_at": "2026-12-28T04:22:10.229Z",
   "comments": [
     {
       "id": "tjd5siiwdmtfvcd7x",
@@ -76,6 +76,19 @@
       "created_by_id": "user_y2srvc4cu",
       "created_by": "norastreable@gmail.com",
       "updated_date": "2026-09-21T16:43:43.316Z"
+    },
+    {
+      "id": "sbv6ag42omr988wps",
+      "episode_id": "6a42ac200cc0e4fc3db3696a",
+      "user_id": "user_y2srvc4cu",
+      "user_name": "anibal2",
+      "user_avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=user_y2srvc4cu",
+      "content": "¡Ha enviado un Regalo Nitro Especial! 🎁💎",
+      "created_date": "2026-07-06T12:59:41.344Z",
+      "likes": [],
+      "dislikes": [],
+      "is_gift": true,
+      "updated_date": "2026-07-06T12:59:41.344Z"
     }
   ]
 }
